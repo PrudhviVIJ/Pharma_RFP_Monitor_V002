@@ -2,17 +2,6 @@ name: Daily Pharma RFP Monitor
 
 on:
   workflow_dispatch:
-    inputs:
-      reset_database:
-        description: "Clear the project PostgreSQL tables before this run"
-        required: false
-        type: boolean
-        default: false
-      reset_scrape_state:
-        description: "Clear cached scrape fingerprints and previous reports before this run"
-        required: false
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -59,64 +48,6 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install -r requirements.txt
-          python -c "import google.genai as genai; print('google-genai import OK:', genai.__file__)"
-
-      - name: Reset project database
-        if: github.event_name == 'workflow_dispatch' && inputs.reset_database == true
-        env:
-          POSTGRES_DSN: ${{ secrets.POSTGRES_DSN }}
-        run: |
-          if [ -z "$POSTGRES_DSN" ]; then
-            echo "::error::POSTGRES_DSN secret is missing"
-            exit 1
-          fi
-          python -m pip install "psycopg[binary]==3.2.10"
-          python - <<'PY'
-          import os
-          import psycopg
-
-          dsn = os.environ["POSTGRES_DSN"]
-          options = {} if any(host in dsn.lower() for host in ("localhost", "127.0.0.1", "::1")) else {"sslmode": "require"}
-          with psycopg.connect(dsn, **options) as connection:
-              with connection.cursor() as cursor:
-                  cursor.execute("""
-                      CREATE TABLE IF NOT EXISTS rfp_monitor_runs (
-                          run_id TEXT PRIMARY KEY,
-                          checked_at TIMESTAMPTZ NOT NULL,
-                          status TEXT NOT NULL,
-                          records INTEGER NOT NULL DEFAULT 0,
-                          failed_records INTEGER NOT NULL DEFAULT 0,
-                          flagged_records INTEGER NOT NULL DEFAULT 0,
-                          alerts INTEGER NOT NULL DEFAULT 0
-                      )
-                  """)
-                  cursor.execute("""
-                      CREATE TABLE IF NOT EXISTS rfp_opportunities (
-                          opportunity_key TEXT PRIMARY KEY,
-                          company TEXT NOT NULL,
-                          source_url TEXT NOT NULL,
-                          last_run_id TEXT NOT NULL REFERENCES rfp_monitor_runs(run_id),
-                          checked_at TIMESTAMPTZ NOT NULL,
-                          is_flagged BOOLEAN NOT NULL DEFAULT FALSE,
-                          alert_sent BOOLEAN NOT NULL DEFAULT FALSE,
-                          data JSONB NOT NULL
-                      )
-                  """)
-                  cursor.execute("""
-                      CREATE TABLE IF NOT EXISTS rfp_monitor_output_files (
-                          run_id TEXT NOT NULL REFERENCES rfp_monitor_runs(run_id) ON DELETE CASCADE,
-                          relative_path TEXT NOT NULL,
-                          mime_type TEXT NOT NULL DEFAULT 'application/octet-stream',
-                          size_bytes BIGINT NOT NULL,
-                          sha256 TEXT NOT NULL,
-                          content BYTEA NOT NULL,
-                          stored_at TIMESTAMPTZ NOT NULL,
-                          PRIMARY KEY (run_id, relative_path)
-                      )
-                  """)
-                  cursor.execute("TRUNCATE TABLE rfp_monitor_output_files, rfp_opportunities, rfp_monitor_runs RESTART IDENTITY CASCADE")
-          print("Cleared project PostgreSQL tables.")
-          PY
 
       # 4. Install the browser required by Playwright
       - name: Install Playwright Chromium
@@ -162,18 +93,6 @@ jobs:
       - name: Prepare monitor state
         run: |
           mkdir -p output logs
-
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.reset_scrape_state }}" = "true" ]; then
-            echo "Reset requested: clearing cached scrape state, reports, and daily logs."
-            printf '{}\n' > output/monitor_state.json
-            rm -f output/rfp_grant_matches.csv \
-              output/last_alert_candidates.csv \
-              output/last_run_report.csv \
-              output/opportunities.md \
-              output/gemini_discovered_urls.json \
-              output/health.json
-            rm -rf output/daily_run_logs
-          fi
 
           if [ ! -f output/.monitor-state-cache-v3 ]; then
             echo "No state in the new cache namespace; starting a fresh scrape history."
@@ -251,7 +170,6 @@ jobs:
       - name: Run Pharma RFP Monitor
         env:
           INPUT_XLSX: RFP Scrape Pharma URLs.xlsx
-          ALERT_MIN_LEAD_DAYS: "7"
           GOOGLE_SHEETS_SPREADSHEET_ID: ${{ secrets.GOOGLE_SHEETS_SPREADSHEET_ID }}
           GOOGLE_SHEETS_WORKSHEET: ${{ vars.GOOGLE_SHEETS_WORKSHEET || 'Pharma RFP Monitor' }}
           GOOGLE_SERVICE_ACCOUNT_JSON: credentials/google_service_account.json
@@ -278,7 +196,7 @@ jobs:
 
       # 9. Verify generated outputs
       - name: Verify monitor outputs
-        if: success()
+        if: always()
         run: |
           echo "Output directory:"
           ls -la output || true
@@ -334,4 +252,13 @@ jobs:
             output/opportunities.md
             output/daily_run_logs/
           if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Upload daily run CSV logs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: pharma-rfp-daily-run-logs
+          path: output/daily_run_logs/
+          if-no-files-found: warn
           retention-days: 30
