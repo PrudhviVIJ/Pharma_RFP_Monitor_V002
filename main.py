@@ -1778,13 +1778,8 @@ def send_review_digest(review_candidates):
             ("Company", candidate.get("company", "")),
             ("Candidate type", candidate.get("candidate_type") or classify_candidate_type(candidate)),
             ("RFP title", get_rfp_mail_title(candidate)),
-            ("Source page title", candidate.get("page_title", "") or "Not identified"),
             ("Application/source URL", url),
-            ("Review level", candidate.get("review_level", "Further review required")),
             ("Deadline", candidate.get("deadline_text") or candidate.get("deadline_date", "") or "Not identified"),
-            ("Why retained", candidate.get("verification_reason", "Review required")),
-            ("Gemini confidence", candidate.get("gemini_second_confidence", "Not available")),
-            ("Gemini second review", candidate.get("gemini_second_summary", "Not available")),
             ("Evidence", candidate.get("gemini_second_evidence") or evidence),
         ]
         text_blocks.append("\n".join(f"{label}: {value}" for label, value in fields))

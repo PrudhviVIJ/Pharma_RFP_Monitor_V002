@@ -204,13 +204,13 @@ Manual-review candidates are not confirmed alerts. The review email includes:
 - company;
 - candidate type;
 - RFP title;
-- source page title;
 - application/source URL;
-- review level;
 - deadline;
-- retention reason;
-- Gemini confidence and second-review summary;
 - source evidence.
+
+The source page title, review level, retention reason, Gemini confidence, and
+Gemini second-review summary remain available in the CSV and daily audit
+outputs, but are intentionally not included in outbound email.
 
 Review candidates are sent to `REVIEW_ALERT_TO`. Confirmed alerts are sent to `ALERT_TO`.
 
