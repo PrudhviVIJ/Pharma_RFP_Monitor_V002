@@ -1,9 +1,21 @@
 {
-  "run_id": "8bdac38ba6bb",
-  "checked_at": "2026-11-24T08:55:44+05:30",
+  "run_id": "29585549e166",
+  "checked_at": "2026-12-03T08:49:40+05:30",
   "status": "degraded",
-  "records": 85,
-  "failed_records": 8,
-  "flagged_records": 32,
-  "alerts": 1
+  "records": 254,
+  "failed_records": 53,
+  "flagged_records": 38,
+  "alerts": 0,
+  "review_candidates": 22,
+  "failed_urls_for_retry": 53,
+  "known_source_records": 118,
+  "independent_discovery_candidates": 171,
+  "independent_discovery_verified": 136,
+  "not_found_cooldown_days": 7,
+  "not_found_cooldown_skipped": 142,
+  "not_found_suppressions_active": 391,
+  "gemini_second_review_submitted": 47,
+  "gemini_second_review_rejected": 25,
+  "gemini_alert_second_review_submitted": 0,
+  "gemini_alert_second_review_rejected": 0
 }

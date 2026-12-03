@@ -1,14 +1,1028 @@
 [
   {
+    "company": "Ironwood Pharmaceuticals",
+    "url": "https://grants.ironwoodpharma.com/grants/user/login",
+    "description": "Ironwood Grants Management System for non-profit service, medical education, and patient advocacy organizations.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "AstraZeneca",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf8bwNZ7-dbKYtu-9xLR7YdC1Sl6xkLrJI7CAUPtwNMgKwYg5hGOYR29G_tkuLrzNlcnFQaot3_fZ1tAIgbZmto7yhf5cyeS7U7u_45Lraa1n55uHpuiYCTqiMQi-sGCk_jX1jO0AlJKbuVcsmqKRC4AKWPNtVpl4zFIGKEaJ8kPJjY_CyYqDcS4FESHzc2ike",
+    "description": "AstraZeneca US Medical Education & Scientific Sponsorships portal for independent medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Merck",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk3e_WgYBsxVXVKLsmhguNtkU7m-AnvbJL7CCSZgvUnnmbLiiDl0Wkm20oc2kWlMyg8jO1dkZfnhL22QmI29VZN_fY380oUtVZ5U5BPIKaqs6e085CIuVVGx86Sl45YRdF3zo0S9AL2HS-qYyHEK_HDQ==",
+    "description": "Merck grants and awards portal for innovative research funding.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sanofi",
+    "url": "https://www.sanofi.us/en/our-company/social-impact/corporate-social-responsibility/contributions-and-giving",
+    "description": "Sanofi contributions and giving programs portal for research and independent medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Eisai",
+    "url": "https://www.eisaigrants.com/",
+    "description": "Eisai grants website for Medical Education and Investigator Initiated Studies grant applications.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Bayer",
+    "url": "https://www.fund.bayer.us/grant-programs",
+    "description": "Bayer Fund grant programs focused on Food & Nutrition and Health & Wellness.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "GSK",
+    "url": "https://www.gsk.com/en-gb/responsibility/grants-and-donations/",
+    "description": "GSK grants and donations portal for healthcare and scientific initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Takeda",
+    "url": "https://www.takeda.com/about/corporate-responsibility/funding/",
+    "description": "Takeda Global CSR Program funding and donation/grant request portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Amgen",
+    "url": "https://www.amgen.com/responsibility/healthy-people/community-investment/amgen-foundation/amgen-foundation-grants",
+    "description": "Amgen Foundation grants portal for nonprofit organizations and medical education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "BMS",
+    "url": "https://www.bms.com/our-impact/corporate-giving/funding-opportunities.html",
+    "description": "Bristol Myers Squibb portal for funding opportunities in various therapeutic areas.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Geron",
+    "url": "https://www.geron.com/about-geron/partnerships/",
+    "description": "Geron partnerships and funding portal for medical education, charitable grants, and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Pfizer",
+    "url": "https://www.pfizer.com/about/programs-policies/grants/independent-medical-education",
+    "description": "Pfizer Independent Medical Education grants portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "AbbVie",
+    "url": "https://grants.abbvie.com/",
+    "description": "AbbVie centralized grant portal for US and Puerto Rico grant requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Johnson & Johnson",
+    "url": "https://www.jnj.com/innovativemedicine/us/grants-and-giving/educational",
+    "description": "Johnson & Johnson grant portal for medical education grants and fellowships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Astellas",
+    "url": "https://www.astellas.com/en/science/research-and-development/external-funding",
+    "description": "Astellas external funding and support portal for research and medical education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Abbott",
+    "url": "https://www.cardiovascular.abbott/us/en/hcp/grants-donations/product-charitable-donations.html",
+    "description": "Abbott Medical Device Grants Program for education, charitable initiatives, and fellowships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Alkermes",
+    "url": "https://www.alkermes.com/research-and-development/medical-education-grants",
+    "description": "Alkermes medical education grants portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Biomarin",
+    "url": "https://biomarin.eu/our-science/funding-and-support/",
+    "description": "BioMarin funding and support portal for independent research.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Blueprint Medicines",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE22IhonUuxS4udrU8peVnAGTHHWCjhur2u-czNfch_ZR8_aO9ZCetaTOo6PEi27URCP29f69SINNVbB5aTSE6QSWGHBHOY3fdFCqpxiW0aT5MZyOxrqYZ_hyhE7CoCFCIg4MmH3i147ARDK8Wf_u7upuqUqhaKNLU7LNanEEefCA==",
+    "description": "Blueprint Medicines funding portal for independent medical education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Novo Nordisk",
+    "url": "https://novonordiskfonden.dk/en/grant",
+    "description": "Novo Nordisk Foundation grant overview for various research funding opportunities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Otsuka",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHczYJoSLcvuig05nvGB88AM-gYeA97ZZUTuRJbMHCL6mXROqG0yjfmOuPqqzHVLUuWUV9_YxMhRIMgG2EXz21XueXnppbRMHKdSBam5JL4nEf5orR1cmfAhNf-eeTFT2NsZ5lR",
+    "description": "Otsuka Canada Pharmaceutical Inc. grants and donations portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Regeneron",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0HUAazsjyMahkrqX5hmAmVM8uu4-_5gmEIbiRh6lo7u4EolqO0f5DGCpxP_zVsgb7gOKejF0zn2mgJGpewHtuIF0IrbFvUMYuECQuWM-RTn5IswvnH_TahA7QNA==",
+    "description": "Regeneron grants and funding portal for corporate, educational, and research requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sarepta Therapeutics",
+    "url": "https://www.sarepta.com/about-us/grants-giving",
+    "description": "Sarepta Therapeutics grants and giving portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ipsen Biopharmaceutical(SAP network)",
+    "url": "https://www.ipsen.com/us/grants/",
+    "description": "Ipsen US grant request portal for medical education and research fellowships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Alnylam",
+    "url": "https://www.alnylam.com/about-alnylam/grants-and-giving",
+    "description": "Alnylam grants and giving portal for educational grants and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Acadia Pharmaceuticals",
+    "url": "https://acadia.com/en-us/healthcare-professionals/resources/independent-medical-education-grants",
+    "description": "Acadia Pharmaceuticals independent medical education grants portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ardelyx",
+    "url": "https://ardelyx.com/about-us/corporate-giving/",
+    "description": "Ardelyx corporate giving portal for medical education grants and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ascendis Pharma",
+    "url": "https://ascendispharma.com/pipeline/medical-grants/",
+    "description": "Ascendis Pharma medical grants portal for education and advocacy.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "argenx",
+    "url": "https://argenx.com/who-we-are/grants",
+    "description": "argenx grants program portal for independent medical education initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Biogen",
+    "url": "https://grantsandgiving.biogen.com/",
+    "description": "Biogen Grants Office portal for funding opportunities, fellowships, and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "BioMarin",
+    "url": "https://www.biomarin.com/our-science/external-research/",
+    "description": "External Research Program supporting investigator-sponsored clinical research.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Becton Dickinson (BD)",
+    "url": "https://www.bd.com/en-us/company/corporate-social-responsibility/global-external-funding",
+    "description": "Global External Funding Program for educational and research initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Boehringer Ingelheim",
+    "url": "https://www.boehringer-ingelheim.com/us/funding-opportunities",
+    "description": "Funding and grant opportunities for research studies and community initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Boston Scientific",
+    "url": "https://www.bostonscientific.com/en-US/professionals/investigator-sponsored-research.html",
+    "description": "Investigator-Sponsored Research Program supporting independent research studies.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "BMS (Bristol Myers Squibb)",
+    "url": "https://www.bms.com/about-us/responsibility/independent-medical-education.html",
+    "description": "Independent medical education grant portal to advance clinical practice.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Chiesi",
+    "url": "https://www.chiesiusa.com/patients-community/grants/",
+    "description": "Grant program funding for independent medical education, scientific support, and fellowships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Corcept Therapeutics",
+    "url": "https://corcept.com/grants/",
+    "description": "Grants for medical and patient education to enhance knowledge and patient care.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "CSL Behring",
+    "url": "https://www.csl.com/careers/research-and-development/awards-and-grants",
+    "description": "Awards and research initiatives supported by CSL.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Daiichi Sankyo",
+    "url": "https://daiichisankyo.us/investing-in-communities/independent-grants",
+    "description": "Independent Medical Education and Patient Education grant portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Edwards Lifesciences",
+    "url": "https://res-grants.edwards.com/",
+    "description": "Research Grant Portal for transcatheter, surgical, and critical care studies.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Crinetics",
+    "url": "https://crinetics.com/funding-support/",
+    "description": "Medical education grants and research funding for endocrine disease research.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Catalyst Pharmaceuticals",
+    "url": "https://www.catalystpharma.com/research/",
+    "description": "Investigator-Sponsored Research and charitable grant program.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Exelixis",
+    "url": "https://www.exelixis.com/grants-and-giving/",
+    "description": "Grants and giving initiatives for researchers and nonprofit organizations.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "GE HealthCare",
+    "url": "https://www.gehealthcare.com/about/initiatives/grants",
+    "description": "Online request portal for healthcare educational grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Genentech",
+    "url": "https://www.gene.com/about-us/grants-giving/independent-medical-education",
+    "description": "Independent medical education grants supporting scientific knowledge advancement.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Genmab",
+    "url": "https://www.genmab.com/responsibility/grants-and-sponsorships",
+    "description": "Medical education grants and scientific sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Gilead Sciences",
+    "url": "https://www.gilead.com/purpose/giving/medical-education-grants",
+    "description": "Medical education grants for accredited CE/CME initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Harmony Biosciences",
+    "url": "https://www.harmonybiosciences.com/community-grants",
+    "description": "Community grants program for nonprofits addressing rare neurological diseases.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Hologic",
+    "url": "https://www.hologic.com/hologic-grant-program",
+    "description": "Grant program for medical education, investigator-initiated trials, and charitable initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Idorsia",
+    "url": "https://www.idorsia.com/medical-affairs",
+    "description": "Medical affairs portal for grant and sponsorship requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ipsen",
+    "url": "https://www.ipsen.com/us/responsibility/grant-requests/",
+    "description": "Independent Medical Education grant portal and RFP listings.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ionis Pharmaceuticals",
+    "url": "https://www.ionis.com/science/grants-and-sponsorships.html",
+    "description": "Research funding and medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Janssen / Johnson & Johnson",
+    "url": "https://www.jnj.com/partnerships/education-grants-and-givings",
+    "description": "Grant portal for independent training and medical education initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Jazz Pharmaceuticals",
+    "url": "https://www.jazzpharma.com/science/independent-scientific-research/",
+    "description": "Independent scientific research support program.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Kura Oncology",
+    "url": "https://kuraoncology.com/grants-funding/",
+    "description": "Independent Medical Education Grants Program.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Karyopharm Therapeutics",
+    "url": "https://www.karyopharm.com/grants-and-giving/",
+    "description": "Medical education grants and support for cancer research.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Labcorp",
+    "url": "https://www.labcorp.com/about/community-impact/labcorp-charitable-foundation",
+    "description": "Charitable foundation supporting medical research and healthcare access.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "LivaNova",
+    "url": "https://www.livanova.com/en/about-us/donations-and-grants",
+    "description": "Educational grants and charitable donation request portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Lantheus",
+    "url": "https://www.lantheus.com/grants-charitable-partnerships/",
+    "description": "Research Grants and Investigator Sponsored Trial (IST) program.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Longboard / Lundbeck",
+    "url": "https://www.lundbeck.com/us/our-focus/community-engagement/grants-and-contributions/independent-medical-education",
+    "description": "Independent medical education grant management portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Madrigal Pharmaceuticals",
+    "url": "https://madrigalcorporategiving.com/",
+    "description": "Medical educational grants program portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Medtronic",
+    "url": "https://www.medtronic.com/us-en/healthcare-professionals/investigator-sponsored-research.html",
+    "description": "Investigator Sponsored Research Program.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Merck (US)",
+    "url": "https://www.merck.com/about/research-and-development/grants/",
+    "description": "Grants for medical education and independent scientific programs.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Mirum Pharmaceuticals",
+    "url": "https://mirumpharma.com/grants-sponsorships/",
+    "description": "Grants and sponsorships for rare disease research and education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Novartis",
+    "url": "https://www.novartis.com/us-en/about/grants-and-education",
+    "description": "External funding portal for medical education grants and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Neurocrine Biosciences",
+    "url": "https://www.neurocrine.com/funding-portal/",
+    "description": "Funding and support portal for patient advocacy and educational activities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Olympus",
+    "url": "https://www.olympusamerica.com/grants/",
+    "description": "Grants program for educational and patient-benefitting activities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Osmotica",
+    "url": "https://osmotica.com/grants/",
+    "description": "Grants and investigator-initiated studies (IIS) submission portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Organon",
+    "url": "https://www.organongrants.com/",
+    "description": "Medical education grants and research support portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Recordati Rare Diseases",
+    "url": "https://medical.recordatirarediseases.com/independent-medical-education/",
+    "description": "Information and library of independent educational/research activities supported by Recordati.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "RedHill Biopharma",
+    "url": "https://www.redhillbio.com/pipeline/medical-grant-investigator-initiated-study-requests/",
+    "description": "Portal for medical grant and investigator-initiated study requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Roche",
+    "url": "https://www.gene.com/medical-professionals/independent-medical-education",
+    "description": "Grant portal for independent medical education supported by Genentech/Roche.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Shionogi",
+    "url": "https://www.shionogi.com/uk/en/innovation/grants-and-donations.html",
+    "description": "Overview of the grants and donations program for healthcare organizations and research initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Teva Pharmaceuticals",
+    "url": "https://www.tevapharm.com/hcp-education/hcp-grants/",
+    "description": "Official portal for submitting HCP education grant requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
     "company": "UCB",
-    "url": "https://www.ucb.com/our-science/Our-commitments/Grants/RFP-Acute-Seizures-Outpatient-Preparedness",
-    "description": "UCB has announced a Request for Proposals (RFP) for independent medical education initiatives. This funding opportunity seeks to support high-quality educational programs that address critical gaps in the recognition, assessment, and management of acute seizure events and seizure emergencies among people living with epilepsy.",
+    "url": "https://www.ucb.com/responsibility/grants",
+    "description": "UCB accepts grant applications and supports independent projects that foster an increased understanding of scientific and clinical issues through their External Funding team.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Vertex Pharmaceuticals",
+    "url": "https://www.vrtx.com/responsibility/investigator-sponsored-studies-grants-sponsorships",
+    "description": "Information regarding investigator-sponsored studies, research grants, and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Grifols",
+    "url": "https://www.grifols.com/en/scientific-awards-and-programs",
+    "description": "Details on scientific awards, investigator-sponsored research, and medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sanofi Rare Diseases",
+    "url": "https://www.sanofi.us/en/corporate-responsibility/corporate-giving-and-support",
+    "description": "Official portal for grant applications, including independent medical education and fellowships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Takeda Oncology",
+    "url": "https://www.takeda.com/what-we-do/research-and-development/independent-medical-education-grants/",
+    "description": "Information on independent medical education grants for healthcare professionals and systems.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ipsen Biopharmaceutical",
+    "url": "https://www.ipsen.com/us/responsibility/grant-requests/",
+    "description": "Guidelines and information for requesting medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "ADC Therapeutics",
+    "url": "https://adctherapeutics.com/medical-information/continuing-medical-education-grants/",
+    "description": "Information regarding support for independent Continuing Medical Education (CME) grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Axsome Therapeutics",
+    "url": "https://www.axsome.com/medical-affairs/independent-medical-education",
+    "description": "Information on independent medical education grant support.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Azurity Pharmaceuticals",
+    "url": "https://www.azurity.com/education-grant-application/",
+    "description": "Online application form for educational grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Bioventus",
+    "url": "https://www.bioventus.com/grants-committee/",
+    "description": "Information on educational grants, research grants, and charitable donations.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Crinetics Pharmaceuticals",
+    "url": "https://www.crinetics.com/funding-support/",
+    "description": "Information on medical education grants and investigator-initiated studies.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Dexcom",
+    "url": "https://www.dexcom.com/en-us/educational-grants",
+    "description": "Portal for managing requests for educational grants and charitable donations.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Esperion Therapeutics",
+    "url": "https://www.esperion.com/grants",
+    "description": "Information regarding unsolicited educational grant requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Exact Sciences",
+    "url": "https://www.exactsciences.com/grants",
+    "description": "Information regarding grant submissions and the proposal process.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Puma Biotechnology",
+    "url": "https://www.pumabiotechnology.com/medical-affairs/independent-medical-education.html",
+    "description": "Information and application process for independent medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "SK Life Science",
+    "url": "https://www.sklsi.com/medical-education-grant-request/",
+    "description": "Instructions and form for requesting medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "SpringWorks Therapeutics",
+    "url": "https://www.springworkstx.com/medical-grants/",
+    "description": "Information on support for sponsorships, medical education, and corporate memberships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Servier Pharmaceuticals",
+    "url": "https://servier.us/grants-and-funding/",
+    "description": "Portal for medical grant funding and advocacy charitable giving.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Siemens Healthineers",
+    "url": "https://www.varian.com/about-varian/medical-affairs/grants",
+    "description": "Information on the Varian Global Education Grant Program for healthcare professionals.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Neurelis",
+    "url": "https://neurelis.com/grants",
+    "description": "Information regarding the grant application portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Supernus Pharmaceuticals",
+    "url": "https://www.supernus.com/funding-giving-portal",
+    "description": "Portal for requesting grants and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Tris Pharma",
+    "url": "https://www.trismedical.com/grants/",
+    "description": "Portal for medical education grants including continuing medical education programs.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ultragenyx",
+    "url": "https://www.ultragenyx.com/grants-and-contributions/",
+    "description": "Information regarding educational grants for clinical and scientific programs.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "United Therapeutics",
+    "url": "https://www.unither.com/grants-scientific-sponsorships/",
+    "description": "Information on grant support for medical education and scientific sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Mindray",
+    "url": "https://www.mindray.com/content/dam/xpace/en_us/about-us/community-engagement-grants/Mindray-Third-Party-Educational-Grant-Request-Form-ver.1.pdf",
+    "description": "Third-Party Educational Grant Request Form for independent medical education support.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Menarini",
+    "url": "https://medical.menarinistemline.com/Resources/MedInfoResources",
+    "description": "Information regarding Medical Education Grants, patient advocacy sponsorships, and research submissions.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sandoz",
+    "url": "https://www.sandoz.com/us-en/about-us/corporate-responsibility/partnerships-collaborations/",
+    "description": "Overview of partnerships, collaborations, and educational grant programs.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sun Pharmaceutical Industries",
+    "url": "https://www.sunpharmamedical.com/grant-and-iit-submissions",
+    "description": "Information on grant and investigator-initiated trial (IIT) submissions.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Jazz Pharma",
+    "url": "https://www.jazzpharma.com/our-purpose/medical-education",
+    "description": "Medical Education Grants application portal for healthcare-related educational activities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Bristol Myers Squibb",
+    "url": "https://www.bms.com/medical-resources/healthcare-providers/independent-medical-education.html",
+    "description": "Global Independent Medical Education grant application portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Eli Lilly",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF52kLxgalTBfyU0bon0XJi01Zzo1XhgW5m8lj8bR_s7ag-VrWUqDHdhLWX-5EUQ5Hu1R0C5ybNREoYJyWe117OFbQS7_-roLh6pM5QAeIiUz7BTReWAH04kBYdZGzrEN5X0ZMOew==",
+    "description": "Online application portal for healthcare-related continuing education and patient education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Aveo",
+    "url": "https://www.aveooncology.com/medical-information/medical-grants-cme/",
+    "description": "Policy and contact information for requesting continuing medical education grants.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Taiho",
+    "url": "https://www.taihooncology.com/us/grants-donations/continuing-medical-education/",
+    "description": "Grant portal for independent medical education (IME) and other initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Pharmaessentia",
+    "url": "https://pharmaessentiamedical.com/educational-grants/",
+    "description": "Educational grant program details for healthcare professionals.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sobi",
+    "url": "https://www.sobi.com/en/medical-grant",
+    "description": "Information on medical grants for independent educational initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Karyopharm",
+    "url": "https://www.karyopharm.com/responsibility/grants-giving/",
+    "description": "Grants and giving program for independent medical education activities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Novartis",
+    "url": "https://www.novartis.com/us-en/healthcare-professionals/external-funding/educational-grants/professional-medical-education-grants",
+    "description": "Professional medical education grant opportunities in various therapeutic areas.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "ITM RADIOPHARMA",
+    "url": "https://www.itm-radiopharma.com/company/partnership-opportunities/",
+    "description": "Partnership and external funding opportunities for scientific and educational initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "CAMURUS",
+    "url": "https://www.camurus.com/files/Sustainability/Camurus-Grants-23.pdf",
+    "description": "Public list of educational and research grants provided by the company.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Genentech",
+    "url": "https://www.gene.com/good/giving/corporate-giving/imed",
+    "description": "Independent medical education grant support.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Revolution Medicines",
+    "url": "https://www.revmed.com/funding-research-and-support-opportunities/",
+    "description": "Grant portal for independent medical education, research, and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Gilead",
+    "url": "https://www.gilead.com/responsibility/medical-education",
+    "description": "Medical education grants and funding for independent scientific initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Acadia",
+    "url": "https://acadia.com/en-us/healthcare-professionals/resources/independent-medical-education-grants",
+    "description": "Independent medical education grant opportunities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Argenx",
+    "url": "https://argenx.com/who-we-are/grants",
+    "description": "Grants program for independent medical education initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Axsome",
+    "url": "https://axsomemedicalaffairs.com/independent-medical-education/",
+    "description": "Independent medical education and grant support information.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Corcept",
+    "url": "https://corcept.com/resources/grants/",
+    "description": "Research grants for clinical studies and medical/patient education support.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Edward Lifesciences",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnNDl_2HvDpzT0MuuPY3ON3YP75ZSEk_NR8iAFFtXTSAn-Psi0If2VwI6BNRbPi2rLBJ6Zsyc49ECm3LG_UxMFegxlwxHdogFqNlzNkIF83CXE0_g=",
+    "description": "Educational grant portal for clinical knowledge and medical education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Enterra",
+    "url": "https://www.enterramedical.com/hcp/hcp-resources/grants-isr/",
+    "description": "Grants and investigator-sponsored research (ISR) submission portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Esperion Therapeutic Inc",
+    "url": "https://www.esperion.com/science/grants",
+    "description": "Information on independent medical education grant requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Fujifilm",
+    "url": "https://assets.fujifilmusa.com/hcus/endoscopy/landing-pages/endoscopy-requests/",
+    "description": "Information on events, grants, and in-kind equipment requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "GE Healthcare",
+    "url": "https://www.gehealthcare.com/en-us/about/medical-education-grants",
+    "description": "Healthcare grants and application information for Pharmaceutical Diagnostics.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Integra",
+    "url": "https://products.integralife.com/integra-lifesciences-grants",
+    "description": "Grants portal for educational events and programs.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ipsen Biopharmaceutical",
+    "url": "https://www.ipsen.com/us/grants/",
+    "description": "Grant request information for healthcare professional education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Ionis Pharma",
+    "url": "https://ionis.com/about-us/grants-and-sponsorships",
+    "description": "Medical education grants and sponsorship information.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Lundbeck",
+    "url": "https://www.lundbeck.com/us/our-focus/community-engagement/grants-and-contributions/independent-medical-education",
+    "description": "Contribution portal for independent medical education grant requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Madrigal pharmaceuticals",
+    "url": "https://madrigalcorporategiving.com/medical-educational-grants/",
+    "description": "Medical educational grants program application portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Mitsubishi",
+    "url": "https://www.tanabe-pharma.com/en/sustainability/social/community/community_medical.html",
+    "description": "Information on medical educational subsidies and support activities.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Nestle Healthscience",
+    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGU0wUPMKBEzSH5JAXltvqG-X-FzAOc_cvglzEHN7l5Wb68L4MpAQF-DJjpzoIyyH6_ZTRNrgR4jM0zQL2Jl4UQUhBCc58LIKoa4GZ9J2BFD5j76W7tMohrIpUp",
+    "description": "Grant opportunities for independent accredited and non-accredited medical education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "pentax",
+    "url": "https://www.pentaxmedical.com/us/about-us/grant-and-donation-requests",
+    "description": "Grant and donation request procedures for non-profit organizations and professional societies.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Puma Biotech",
+    "url": "https://www.pumabiotechnology.com/contacts/ime.html",
+    "description": "Independent Medical Education grant program application portal.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Recordati",
+    "url": "https://medical.recordatirarediseases.com/en/independent-medical-education/",
+    "description": "Information and portal for submitting independent medical education and research grant requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "SK Lifesciences",
+    "url": "https://medicalinfo.sklifescienceinc.com/grants",
+    "description": "Guidelines and request forms for medical education grants and investigator-initiated studies.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Servier",
+    "url": "https://www.serviermedical.us/s/grants-and-funding",
+    "description": "Portal for medical grant funding and investigator-sponsored studies in therapeutic areas of interest.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Siemens",
+    "url": "https://www.siemens-healthineers.com/en-us/company/healthcare-giving",
+    "description": "Information on charitable donations and educational grants provided by Siemens Healthineers.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Sun Pharmaceuticals",
+    "url": "https://www.sunpharmamedical.com/en-us/grant-iit-submissions.html",
+    "description": "Grant submission guidelines for medical education programs and investigator-initiated trials.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Tris Pharma",
+    "url": "https://www.trismedical.com/medical-affairs/grants/",
+    "description": "Medical education grant procedures and investigator-initiated studies (IIS) program details.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "ViiV Healthcare",
+    "url": "https://viivhealthcare.com/en-ca/medical-grants/",
+    "description": "Information and application portal for medical education grants and sponsorships.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Incyte Corporation",
+    "url": "https://www.incyte.com/responsibility/grants-and-giving",
+    "description": "Portal for submitting requests for independent medical education (IME) grants and charitable contributions.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "FUJIFILM",
+    "url": "https://www.fujifilmhealthcare.com/us/en/about/grants-events",
+    "description": "Application information for medical education grants and technology loans for healthcare professionals.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "TerSera Therapeutics",
+    "url": "https://tersera.com/our-science/grant-requests",
+    "description": "Information regarding independent medical education grants and investigator-initiated sponsored research.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Accord Healthcare",
+    "url": "https://www.accordbiopharma.com/medical-affairs/grant-request/",
+    "description": "Guidelines for submitting medical education grant requests to Accord BioPharma.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Allergan (AbbVie)",
+    "url": "https://grants.abbvie.com/",
+    "description": "Official AbbVie grants portal for independent medical education (IME) funding requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Bausch Health Companies",
+    "url": "https://www.bauschhealth.com/grants",
+    "description": "Official portal for Professional Medical Education Grants and Investigator-Initiated Studies (IIS).",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Baxter International",
+    "url": "https://www.baxter.com/about-baxter/corporate-responsibility/baxter-foundation",
+    "description": "The Baxter International Foundation provides grant funding for various initiatives, including those focused on healthcare access and STEM education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Collegium Pharmaceutical",
+    "url": "https://www.collegiumpharma.com/medical-grants",
+    "description": "Information regarding the submission of independent medical education grant requests to Collegium Pharmaceutical.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Emergent BioSolutions",
+    "url": "https://www.emergentbiosolutions.com/responsibility/medical-education-and-external-research-grant-programs/",
+    "description": "Details regarding Emergent BioSolutions' support for independent medical education and externally sponsored scientific research.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Fresenius Kabi USA",
+    "url": "https://www.fresenius-kabi.com/us/news/fresenius-kabi-grants-100-000-for-hospital-nutrition",
+    "description": "Information on research grants provided by Fresenius Kabi to support clinical nutrition research and initiatives.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Johnson & Johnson",
+    "url": "https://www.jnj.com/grants-and-giving",
+    "description": "Information and portal for requesting medical education grants for healthcare professionals.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Kowa Pharmaceuticals America",
+    "url": "https://www.kowapharma.com/our-responsibility/",
+    "description": "Details regarding the provision of unrestricted grants for independent medical education programs.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Leadiant Biosciences",
+    "url": "https://leadiant.com/grants/",
+    "description": "Guidelines and submission process for educational grants supporting healthcare professional and patient education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Kedrion Biopharma",
+    "url": "https://www.kedrion.com/news/kedrion-supports-the-idf-research-grant-program-for-the-second-year/",
+    "description": "Announcement regarding support for the Immune Deficiency Foundation (IDF) Research Grant Program.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Novartis",
+    "url": "https://www.novartis.com/us-en/about/corporate-responsibility/grants-and-education",
+    "description": "Information and portal access for Professional Medical Education Grants, including funding areas and submission requirements.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Perrigo Company",
+    "url": "https://www.perrigo.com/corporate-responsibility/the-perrigo-foundation/",
+    "description": "The Perrigo Company Charitable Foundation provides grant opportunities for non-profit organizations focused on health, well-being, and education.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Regeneron Pharmaceuticals",
+    "url": "https://www.regeneron.com/responsibility/grants-and-funding",
+    "description": "Regeneron provides portals for educational funding (IME), charitable contributions for patient advocacy, and research requests.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Procter & Gamble",
+    "url": "https://www.pg.com/en/community-impact/",
+    "description": "P&G's community impact page provides information on charitable giving and how to apply for support through the P&G Fund.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Solvay",
+    "url": "https://www.solvay.com/en/sustainability/communities-and-philanthropy",
+    "description": "The Ernest Solvay Fund offers financial support to initiatives in STEM education, environmental challenges, and local community well-being near Solvay industrial sites.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Tarsus Pharmaceuticals",
+    "url": "https://tarsus-science.com/medical-affairs/grants/",
+    "description": "Information regarding the submission of requests for Medical Education grant funding.",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Warner Chilcott",
+    "url": "https://www.osmotica.com/grants-and-contributions/",
+    "description": "Grant and contribution information for Osmotica Pharmaceuticals (successor to Warner Chilcott assets).",
+    "discovered_from": "gemini_public_company_source"
+  },
+  {
+    "company": "Pfizer",
+    "url": "https://www.pfizer.com/about/programs-policies/grants/competitive-grants-program",
+    "description": "Pfizer's competitive grant program uses a publicly posted Request for Proposal (RFP) to solicit applications for independent medical education, investigator-sponsored research, and quality improvement initiatives.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Taiho Oncology",
+    "url": "https://www.taihooncology.com/us/grants_donations/continuing-medical-education/",
+    "description": "Taiho Oncology issues Requests for Proposal (RFP) for independent medical education (IME) programs focused on oncology, including metastatic gastric and colorectal cancers.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "AstraZeneca",
+    "url": "https://www.astrazeneca.com/",
+    "description": "AstraZeneca utilizes a Request for Proposal (RFP) process for independent medical education (IME) grants to address identified educational gaps in specific therapeutic areas such as transthyretin amyloidosis.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Genentech",
+    "url": "https://funding.gene.com",
+    "description": "Genentech (a member of the Roche Group) provides public notice of funding availability for independent medical education through a Request for Proposal (RFP) process published on its funding request system.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Boehringer Ingelheim",
+    "url": "https://pro.boehringer-ingelheim.com/funding",
+    "description": "Boehringer Ingelheim posts open Requests for Proposal (RFP) for independent medical education (IME) activities, such as online education for non-small cell lung cancer (NSCLC).",
     "discovered_from": "gemini_google_search"
   },
   {
     "company": "Rigel Pharmaceuticals",
-    "url": "https://www.rigel.com/pipeline/independent-medical-education",
-    "description": "Rigel Pharmaceuticals has an Independent Medical Education (IME) Grant Request for Proposal focused on the evolving treatment landscape and disease management for patients with ER-positive/HER-negative metastatic breast cancer.",
+    "url": "https://www.rigel.com/responsibility/independent-medical-education",
+    "description": "Rigel Pharmaceuticals announces Requests for Proposal (RFP) for high-quality, fair-balanced, and objective independent medical education (IME) activities related to its areas of therapeutic interest.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Bristol Myers Squibb",
+    "url": "https://www.bms.com/about-us/corporate-giving/independent-medical-education.html",
+    "description": "Bristol Myers Squibb publishes Request for Education (RFE) documents for independent medical education, which serve as formal requests for proposals to address identified HCP educational needs.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Gilead Sciences",
+    "url": "https://www.gilead.com/purpose/partnerships/grants",
+    "description": "Gilead Sciences manages an RFP program for funding opportunities in virology, infectious diseases, and oncology, where investigators are invited to submit proposals addressing specific research gaps.",
+    "discovered_from": "gemini_google_search"
+  },
+  {
+    "company": "Knoa Pharma",
+    "url": "https://knoapharma.com/research/",
+    "description": "Knoa Pharma supports investigator-initiated research through a competitive Request for Proposal (RFP) process, specifically currently focused on opioid overdose reversal research.",
     "discovered_from": "gemini_google_search"
   }
 ]

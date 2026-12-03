@@ -1,24 +1,28 @@
 # Pharma RFP / Grant Monitor (Windows)
 
+For the complete architecture, configuration, operating procedures, alert rules,
+troubleshooting guide, and release checklist, see
+[`docs/PROJECT_DOCUMENTATION.md`](docs/PROJECT_DOCUMENTATION.md).
+
 Checks the company URLs listed in the Excel workbook, follows a bounded set of relevant same-site links, and records page-level funding signals. When enabled, Gemini reviews all scraped records after collection to fill missed titles, status, deadlines, eligibility, evidence, and direct application links.
 
 ## What it does
 
 - Reads the hyperlink target in each Excel `URL` cell.
 - Fetches each listed page with `requests` and BeautifulSoup, with an optional Playwright fallback for JavaScript-heavy pages.
-- Applies keyword rules to the page text to identify oncology/neurology RFP signals and changes since the previous run.
-- Requires both an oncology/neurology topic and explicit RFP/proposal language before a record can become an RFP alert.
+- Applies keyword rules to identify configured IME/RFP signals and changes since the previous run. Specialty filtering is optional and disabled by default.
+- Requires explicit RFP/proposal or IME-funding language and verified announcement context before a record can become an RFP alert.
 - Searches only the configured announcement terms: request for proposal, RFP, call for proposal, CCP, call for concept proposal, independent medical education/IME, call for grant applications/CGA, funding opportunity, apply for funding, submit a proposal, external funding, call(s) for grants, and CFG/CFGs.
 - Verifies that those terms occur in an actual announcement/application context instead of treating a footer, policy, form, or unrelated mention as an opportunity.
 - Checks robots.txt/XML sitemaps and follows relevant official links to external grant portals.
 - Supports an authorized Playwright `storage_state` session for portals requiring login; CAPTCHA or access challenges are recorded in `access_issue` for manual review and are not bypassed.
 - Resolves direct RFP/grant/application document links from landing pages and uses that link in email alerts when available.
 - Follows one level of likely RFP/grant/application links from each defined URL (`MAX_LINKS_PER_SEED`, `MAX_DISCOVERED_URLS`).
-- Uses Gemini Search grounding in the scheduled workflow to discover additional public oncology/neurology RFP pages outside the workbook and to review the completed scrape.
+- Uses Gemini Search grounding in the scheduled workflow to discover additional public RFP pages across therapeutic areas outside the workbook and to review the completed scrape.
 - Uses Gemini for discovery and post-scrape content review only. Email handling does not use Gemini: URLs come from links found in the scraped page, and email evidence must be present in the source text.
 - When a page is blocked by login/CAPTCHA/access controls, Gemini may search for a public official alternative; that candidate must be fetched and verified by the monitor before it can be used.
 - Suppresses email alerts when a stated deadline is yesterday or earlier; today and future deadlines remain eligible.
-- Suppresses alerts whose deadline is expired or within `ALERT_MIN_LEAD_DAYS` calendar days (default: 7). Malformed dates such as `January 18,; 2026` are normalized before filtering, including after Gemini enrichment.
+- Suppresses alerts whose deadline is expired or within `ALERT_MIN_LEAD_DAYS` calendar days (the project configuration uses 20). Malformed dates such as `January 18,; 2026` are normalized before filtering, including after Gemini enrichment.
 - Optionally persists each run and the latest record for every monitored opportunity in PostgreSQL.
 - Sends an optional email when the existing change-detection rules identify a positive change. Treat alerts as leads to review on the source page.
 - Verifies document content before email: unrelated policies/forms/templates are excluded from alerts.
@@ -48,11 +52,13 @@ Checks the company URLs listed in the Excel workbook, follows a bounded set of r
    python main.py --discover-gemini
    ```
 
-   To use the expanded seed workbook supplied for the enhanced model, run:
+   The monitor now uses the input workbooks under `input/` by default:
 
    ```powershell
-   python main.py --input "D:\Prudhvi\RFP Scrape\new model\RFP Scrape Pharma URLs.xlsx" --discover-gemini
+   python main.py --input "input\Pharma_URLs_Login_Classification.xlsx" --discover-gemini
    ```
+
+   `input\Pharma names from Drugs.com.xlsx` is loaded as the supplemental pharma-name and stored-public-URL workbook.
 
    The workbook may contain multiple sheets. Each sheet must have `Company` and
    `URL` columns; URL cells may contain friendly labels because the hyperlink
@@ -115,7 +121,7 @@ The relevance score and status signals are heuristic indicators, not confirmatio
 
 ## Run automatically on weekdays at 8 PM IST
 
-After a baseline run and a successful email check, create a Weekly task in Windows Task Scheduler for Monday through Friday at 8:00 PM. Set the program to this project's `.venv\Scripts\python.exe`, arguments to `main.py`, and **Start in** to the project folder. The computer must be powered on and connected to the internet. Check `logs\monitor.log` and the output CSVs after the first scheduled run. The scheduled GitHub workflow stores monitor state in the Actions cache and uploads reports as artifacts; it does not commit generated files to `main`.
+After a baseline run and a successful email check, create a Windows Task Scheduler task that repeats every 4 days at 8:00 PM. Set the program to this project's `.venv\Scripts\python.exe`, arguments to `main.py`, and **Start in** to the project folder. The computer must be powered on and connected to the internet. Check `logs\monitor.log` and the output CSVs after the first scheduled run. The scheduled GitHub workflow also runs every 4 calendar days, stores monitor state in the Actions cache, and uploads reports as artifacts; it does not commit generated files to `main`.
 
 ## Operations and security
 

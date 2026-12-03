@@ -2,6 +2,9 @@ name: Daily Pharma RFP Monitor
 
 on:
   workflow_dispatch:
+  schedule:
+    # 20:00 IST on every fourth calendar day (14:30 UTC).
+    - cron: '30 14 */4 * *'
 
 permissions:
   contents: read
@@ -150,7 +153,13 @@ jobs:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_USE_TLS: ${{ secrets.SMTP_USE_TLS }}
           ALERT_FROM: ${{ secrets.ALERT_FROM }}
-          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_TO: prudhvivijayarao@gmail.com
+          REVIEW_ALERT_TO: pvijayarao1234@gmail.com
+
+          ALERT_MIN_LEAD_DAYS: "20"
+          REQUIRE_VERIFIABLE_ALERT_DEADLINE: "true"
+          IME_FOCUS_ENABLED: "true"
+          GEMINI_SECOND_REVIEW_MAX_RECORDS: "200"
         run: |
           if [ -n "$SMTP_HOST" ] && { [ -z "$ALERT_FROM" ] || [ -z "$ALERT_TO" ]; }; then
             echo "::error::SMTP_HOST is configured but ALERT_FROM or ALERT_TO is missing"
@@ -169,7 +178,9 @@ jobs:
       # 8. Run the Pharma RFP Monitor
       - name: Run Pharma RFP Monitor
         env:
-          INPUT_XLSX: RFP Scrape Pharma URLs.xlsx
+          INPUT_XLSX: input/Pharma_URLs_Login_Classification.xlsx
+          LOGIN_CLASSIFICATION_XLSX: input/Pharma_URLs_Login_Classification.xlsx
+          PHARMA_NAMES_XLSX: input/Pharma names from Drugs.com.xlsx
           GOOGLE_SHEETS_SPREADSHEET_ID: ${{ secrets.GOOGLE_SHEETS_SPREADSHEET_ID }}
           GOOGLE_SHEETS_WORKSHEET: ${{ vars.GOOGLE_SHEETS_WORKSHEET || 'Pharma RFP Monitor' }}
           GOOGLE_SERVICE_ACCOUNT_JSON: credentials/google_service_account.json

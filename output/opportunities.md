@@ -1,66 +1,335 @@
 # RFP and funding opportunities found
 
-**16 relevant opportunities**
+**27 relevant opportunities**
 
-Research checked: November 24, 2026
+Research checked: December 3, 2026
 
-## Neurology opportunities
+## Acute Myeloid Leukemia (Aml) opportunities
 
-1. **UCB – RFP: Acute Seizures Outpatient Preparedness**
+1. **Kura Oncology – Independent Medical Education (ME) Grants Program**
 
-**Status:** Unknown
-**Sponsor:** UCB
+**Status:** Open
+**Sponsor:** Kura Oncology
 **Type:** Grant
-**Focus:** Request for Proposal related to Acute Seizures Outpatient Preparedness.
-**Funding:** rfp; independent medical education; funding opportunity; RFP; Grants
+**Focus:** healthcare provider education
+**Funding:** independent medical education; call for grant applications
 **Geography:** Not identified
 **Deadline:** Not identified
-**Eligible applicants:** Not identified
-**Priority:** MEDIUM
-**Official source:** [https://www.ucb.com/sites/default/files/2026-02/IAR_2025.pdf](https://www.ucb.com/sites/default/files/2026-02/IAR_2025.pdf)
-**Source checked:** [https://www.ucb.com/our-science/Our-commitments/Grants/RFP-Acute-Seizures-Outpatient-Preparedness](https://www.ucb.com/our-science/Our-commitments/Grants/RFP-Acute-Seizures-Outpatient-Preparedness)
+**Eligible applicants:** medical and professional associations, patient organizations, hospitals and health systems, government organizations, medical education companies
+**Priority:** NONE
+**Official source:** [https://kuraoncology.com/grants-funding/](https://kuraoncology.com/grants-funding/)
+**Source checked:** [https://kuraoncology.com/grants-funding/](https://kuraoncology.com/grants-funding/)
 **Evidence:** Not identified
 
-## Oncology opportunities
+## Cancer opportunities
 
-1. **Rigel Pharmaceuticals – Independent Medical Education Grant Program**
+1. **Rigel Pharmaceuticals – Independent Medical Education :: Rigel Pharmaceuticals, Inc. (RIGL)**
 
 **Status:** Open
 **Sponsor:** Rigel Pharmaceuticals
-**Type:** Grant
-**Focus:** Independent Medical Education grants for educational activities related to Metastatic Breast Cancer and Acute Myeloid Leukemia.
-**Funding:** request for proposal; independent medical education; ime; IME; grant proposals; Request for Proposal; RFPs; funding opportunity
+**Type:** RFP
+**Focus:** Rigel is currently accepting IME grant proposals for educational activities, including medical education meetings, conferences, symposia, medical center grand rounds, enduring medical education programs, and similar educational activities in healthcare settings.
+**Funding:** request for proposal; independent medical education; ime
 **Geography:** Not identified
-**Deadline:** Grant proposals are recommended to be submitted at least 60 days prior to the program start date.
-**Eligible applicants:** Medical centers/hospitals; Medical schools/educational institutions; Professional medical societies and associations; Medical education companies
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
 **Priority:** HIGH
 **Official source:** [https://d1io3yog0oux5.cloudfront.net/_15c7e0d5f74b351f924ccf83b3986c0e/rigel/db/830/7508/description/Rigel_IME_RFP_October_2026.pdf](https://d1io3yog0oux5.cloudfront.net/_15c7e0d5f74b351f924ccf83b3986c0e/rigel/db/830/7508/description/Rigel_IME_RFP_October_2026.pdf)
 **Source checked:** [https://www.rigel.com/pipeline/independent-medical-education](https://www.rigel.com/pipeline/independent-medical-education)
 **Evidence:** Eligible Requestors Medical centers/hospitals Medical schools/educational institutions Professional medical societies and associations Medical education companies How to Apply IME grant requests must be submitted independently by the requesting organization to grants@rigel.com .
 
-2. **Pfizer – Clinical Research Studies of Atirmociclib in HR+/HER2- and/or HER2+ Breast Cancer**
+## Cardiovascular opportunities
+
+1. **Novartis – Professional Medical Education Grants | Novartis United States of America**
+
+**Status:** Unknown
+**Sponsor:** Novartis
+**Type:** Grant
+**Focus:** Professional Medical Education Grants
+**Funding:** external funding
+**Geography:** U.S.
+**Deadline:** 60 calendar days prior to the event date
+**Eligible applicants:** Academic medical centers, hospitals, professional associations, accredited CME providers
+**Priority:** MEDIUM
+**Official source:** [https://www.novartis.com/us-en/sites/novartis_us/files/Neuromuscular-Diseases-RFP.pdf](https://www.novartis.com/us-en/sites/novartis_us/files/Neuromuscular-Diseases-RFP.pdf)
+**Source checked:** [https://www.novartis.com/us-en/healthcare-professionals/external-funding/educational-grants/professional-medical-education-grants](https://www.novartis.com/us-en/healthcare-professionals/external-funding/educational-grants/professional-medical-education-grants)
+**Evidence:** Not identified
+
+2. **Bristol Myers Squibb – Corporate Giving and IME requests**
 
 **Status:** Open
-**Sponsor:** Pfizer
-**Type:** RFP
-**Focus:** Clinical Research Studies
-**Funding:** request for proposal; rfp; Request for Proposal; RFP; grant program
-**Geography:** Australia; Brazil; Canada; China; France; Germany; Italy; Japan; Korea; Mexico; Spain; Taiwan; USA; United Kingdom
-**Deadline:** January 12, 2027
-**Eligible applicants:** Organizations are invited to submit an application
-**Priority:** HIGH
-**Official source:** [https://cdn.pfizer.com/pfizercom/rfp_files/Full%20Proposal%20Review%20Summary%20-%20Smoking%20Cessation_0.pdf?VersionId=238yQo07rzjdt5rRiwv_matOmtWa9hEF](https://cdn.pfizer.com/pfizercom/rfp_files/Full%20Proposal%20Review%20Summary%20-%20Smoking%20Cessation_0.pdf?VersionId=238yQo07rzjdt5rRiwv_matOmtWa9hEF)
-**Source checked:** [https://www.pfizer.com/about/programs-policies/grants/competitive-grants](https://www.pfizer.com/about/programs-policies/grants/competitive-grants)
-**Evidence:** Pfizer’s competitive grant program involves a publicly posted Request for Proposal (RFP) that provides detail regarding a specific area of interest and sets timelines for review and approval.
+**Sponsor:** Bristol Myers Squibb
+**Type:** Grant
+**Focus:** Disease awareness, education, access to care, patient support, health equity
+**Funding:** independent medical education; ime; funding requests
+**Geography:** United States
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
+**Priority:** NONE
+**Official source:** [https://www.bms.com/assets/bms/us/english-documents/our-principles/UK-CA-Slavery-Human-Trafficking-Statement.pdf](https://www.bms.com/assets/bms/us/english-documents/our-principles/UK-CA-Slavery-Human-Trafficking-Statement.pdf)
+**Source checked:** [https://www.bms.com/our-impact/corporate-giving/funding-opportunities.html](https://www.bms.com/our-impact/corporate-giving/funding-opportunities.html)
+**Evidence:** Submit now YES - Accepting applications | NO - Not accepting applications Cardiovascular Independent medical education Other types of grants, giving and corporate sponsorship support ( Learn more ) General education - Anticoagulation YES YES Stroke prevention / Atrial fibrillation YES YES VTE treatment and prevention YES YES Hypertrophic cardiomyopathy YES YES Secondary stroke prevention YES YES Cell therapy Independent medical education Other types of grants, giving and corporate sponsorship support ( Learn more ) Cell therapy - Non-Hodgkin’s lymphoma (DLBCL, FL, MCL, MZL) YES YES Cell therapy - Chronic lymphocytic leukemia YES YES Cell therapy - Multiple myeloma YES YES Cell therapy - Syst
 
-3. **Ipsen – Grant Requests - United States**
+## Endocrine Diseases opportunities
+
+1. **Crinetics Pharmaceuticals – ENDO & IPC 2027: A New Era of Acromegaly Management: Updated Clinical Practice Guidelines**
+
+**Status:** Open
+**Sponsor:** Crinetics Pharmaceuticals
+**Type:** Grant
+**Focus:** Medical education grants and investigator-initiated studies
+**Funding:** rfp; request for proposals
+**Geography:** Not identified
+**Deadline:** December 11, 2026; 5:00 PM PT
+**Eligible applicants:** Independent, accredited medical educator
+**Priority:** HIGH
+**Official source:** [https://crinetics.com/wp-content/uploads/2026/10/Crinetics-IME-RFP-ENDO-IPC-2027-Satellite-Symposium_Final_rev102826.pdf](https://crinetics.com/wp-content/uploads/2026/10/Crinetics-IME-RFP-ENDO-IPC-2027-Satellite-Symposium_Final_rev102826.pdf)
+**Source checked:** [https://crinetics.com/funding-support/](https://crinetics.com/funding-support/)
+**Evidence:** Not identified
+
+## Myelodysplastic Syndromes opportunities
+
+1. **Geron – Partnerships - Geron Corporation**
+
+**Status:** Open
+**Sponsor:** Geron
+**Type:** Grant
+**Focus:** Hematology and blood cancer treatment
+**Funding:** independent medical education; ime; funding requests
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Nonprofit, tax-exempt charitable organizations, patient advocacy and healthcare organizations, researchers
+**Priority:** NONE
+**Official source:** [https://www.geron.com/wp-content/uploads/2025/12/2026-Medical-Education-Giving-Overview.pdf](https://www.geron.com/wp-content/uploads/2025/12/2026-Medical-Education-Giving-Overview.pdf)
+**Source checked:** [https://www.geron.com/about-geron/partnerships/](https://www.geron.com/about-geron/partnerships/)
+**Evidence:** Not identified
+
+## Oncology opportunities
+
+1. **Janssen Pharmaceuticals, Inc. – Bladder Implementation 2027 RFP**
+
+**Status:** Open
+**Sponsor:** Janssen Pharmaceuticals, Inc.
+**Type:** Grant
+**Focus:** Medical education grants and RFP announcements
+**Funding:** rfp; submit a proposal
+**Geography:** United States
+**Deadline:** Not identified
+**Eligible applicants:** Eligible organizations
+**Priority:** MEDIUM
+**Official source:** [https://www.jnj.com/innovativemedicine/us/download/Bladder-Implementation-2027-RFP.pdf](https://www.jnj.com/innovativemedicine/us/download/Bladder-Implementation-2027-RFP.pdf)
+**Source checked:** [https://www.jnj.com/innovativemedicine/us/grants-and-giving/educational](https://www.jnj.com/innovativemedicine/us/grants-and-giving/educational)
+**Evidence:** Not identified
+
+## Other Funding Opportunities opportunities
+
+1. **Novo Nordisk – Investigator-Sponsored Studies Program  | Novo Nordisk U.S.**
+
+**Status:** Open
+**Sponsor:** Novo Nordisk
+**Type:** Grant
+**Focus:** There are two annual submission deadlines: March 1 and October 1 at 11:59pm ET Interventional drug research which processes data derived from humans or human specimens.
+**Funding:** rfp
+**Geography:** Not identified
+**Deadline:** Deadline: July 15, 2026 at 11:59pm ET Study drugs available for this submission window: Cagrilintide 2.4mg-Semaglutide 2.4mg s.c.
+**Eligible applicants:** Not identified
+**Priority:** HIGH
+**Official source:** [https://www.novonordisk-us.com/content/dam/nncorp/us/en_us/homepage/partnering-and-innovation/iss/pdfs/NOVO38144_NN_ISS_Quick_Reference_Guide_REL_C00_01_June2026.pdf](https://www.novonordisk-us.com/content/dam/nncorp/us/en_us/homepage/partnering-and-innovation/iss/pdfs/NOVO38144_NN_ISS_Quick_Reference_Guide_REL_C00_01_June2026.pdf)
+**Source checked:** [https://www.novonordisk-us.com/partnering-and-innovation/investigator-sponsored-studies.html](https://www.novonordisk-us.com/partnering-and-innovation/investigator-sponsored-studies.html)
+**Evidence:** There are two annual submission deadlines: March 1 and October 1 at 11:59pm ET Interventional drug research which processes data derived from humans or human specimens.
+
+2. **Galderma Laboratories – Galderma Laboratories, L.P. Medical Grants Portal**
+
+**Status:** Open
+**Sponsor:** Galderma Laboratories
+**Type:** Grant
+**Focus:** Not identified
+**Funding:** rfp; independent medical education; ime
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
+**Priority:** HIGH
+**Official source:** [https://galderma-portal.idea-point.com/Request-for-Proposals.aspx?groupid=GRANT](https://galderma-portal.idea-point.com/Request-for-Proposals.aspx?groupid=GRANT)
+**Source checked:** [https://galderma-portal.idea-point.com/Request-for-Proposals.aspx?groupid=GRANT](https://galderma-portal.idea-point.com/Request-for-Proposals.aspx?groupid=GRANT)
+**Evidence:** Not identified
+
+3. **Galderma Laboratories – Galderma Laboratories, L.P. Medical Grants Portal**
+
+**Status:** Open
+**Sponsor:** Galderma Laboratories
+**Type:** Grant
+**Focus:** Each RFP outlines the specific educational areas of interest, eligibility requirements, submission instructions, and application deadline.
+**Funding:** rfp; independent medical education; ime
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
+**Priority:** HIGH
+**Official source:** [https://galderma-portal.idea-point.com/Request-for-Proposals.aspx?groupid=GRANT](https://galderma-portal.idea-point.com/Request-for-Proposals.aspx?groupid=GRANT)
+**Source checked:** [https://galderma-portal.idea-point.com/Grants.aspx?groupid=GRANT](https://galderma-portal.idea-point.com/Grants.aspx?groupid=GRANT)
+**Evidence:** Each RFP outlines the specific educational areas of interest, eligibility requirements, submission instructions, and application deadline.
+
+4. **Sanofi – Contributions and Giving Programs | Sanofi USA**
+
+**Status:** Unknown
+**Sponsor:** Sanofi
+**Type:** RFP
+**Focus:** Sanofi contributions and giving programs portal for research and independent medical education grants.
+**Funding:** rfp; independent medical education; ime; request for proposal
+**Geography:** USA
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
+**Priority:** MEDIUM
+**Official source:** [https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=9892&x_proposal_type_id=87870](https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=9892&x_proposal_type_id=87870)
+**Source checked:** [https://www.sanofi.us/en/our-company/social-impact/corporate-social-responsibility/contributions-and-giving](https://www.sanofi.us/en/our-company/social-impact/corporate-social-responsibility/contributions-and-giving)
+**Evidence:** Apply now Requests for Proposals: Request for Proposals (RFP) may be posted throughout the year with specific submission deadlines and requirements outlined in each RFP.
+
+5. **Genentech – Genentech: Corporate Giving**
+
+**Status:** Open
+**Sponsor:** Genentech
+**Type:** RFP
+**Focus:** Genentech (a member of the Roche Group) provides public notice of funding availability for independent medical education through a Request for Proposal (RFP) process published on its funding request system.
+**Funding:** request for proposal; rfp; independent medical education; apply for funding
+**Geography:** USA
+**Deadline:** Not identified
+**Eligible applicants:** 501(c)(3) and 501(c)(6) US public charities
+**Priority:** MEDIUM
+**Official source:** [https://cdcciam.gene.com/](https://cdcciam.gene.com/)
+**Source checked:** [https://funding.gene.com](https://funding.gene.com)
+**Evidence:** Learn more about our RFPs IMPORTANT NOTICE: Due to our 2026 year-end close process, the Genentech Funding Request System will stop accepting charitable requests at 12:00 AM PT, November 26, 2026 and will reopen for requests on Monday, January 4, 2027.
+
+6. **Pfizer – Independent Medical Education | Pfizer**
+
+**Status:** Unknown
+**Sponsor:** Pfizer
+**Type:** Grant
+**Focus:** Independent medical education grants and RFP announcements
+**Funding:** request for proposal; rfp; independent medical education
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Eligible organizations
+**Priority:** MEDIUM
+**Official source:** [https://www.pfizer.com/about/programs-policies/grants](https://www.pfizer.com/about/programs-policies/grants)
+**Source checked:** [https://www.pfizer.com/about/programs-policies/grants/independent-medical-education](https://www.pfizer.com/about/programs-policies/grants/independent-medical-education)
+**Evidence:** Not identified
+
+7. **Ardelyx – Corporate Giving - Ardelyx**
+
+**Status:** Unknown
+**Sponsor:** Ardelyx
+**Type:** Grant
+**Focus:** Corporate giving and medical education support.
+**Funding:** independent medical education; ime
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
+**Priority:** NONE
+**Official source:** [https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=10592&x_proposal_type_id=94306](https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=10592&x_proposal_type_id=94306)
+**Source checked:** [https://ardelyx.com/about-us/corporate-giving/](https://ardelyx.com/about-us/corporate-giving/)
+**Evidence:** Not identified
+
+8. **Astellas – External Funding | Astellas**
+
+**Status:** Open
+**Sponsor:** Astellas
+**Type:** Grant
+**Focus:** Improving healthcare outcomes
+**Funding:** independent medical education; ime; external funding
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Healthcare professionals (HCP) or healthcare organizations (HCO)
+**Priority:** NONE
+**Official source:** [https://astellas.com/jp/science/research-and-development/external-funding](https://astellas.com/jp/science/research-and-development/external-funding)
+**Source checked:** [https://www.astellas.com/en/science/research-and-development/external-funding](https://www.astellas.com/en/science/research-and-development/external-funding)
+**Evidence:** Not identified
+
+9. **GSK – GSK Grants and Donations**
+
+**Status:** Open
+**Sponsor:** GSK
+**Type:** Grant
+**Focus:** Independent medical education, charitable contributions, and community partnerships
+**Funding:** independent medical education; ime; call for grant applications
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Non-profit organizations and accredited medical education providers
+**Priority:** NONE
+**Official source:** [https://iris.who.int/bitstream/handle/10665/70482/WHO_IVB_10.09_eng.pdf?sequence=1](https://iris.who.int/bitstream/handle/10665/70482/WHO_IVB_10.09_eng.pdf?sequence=1)
+**Source checked:** [https://www.gsk.com/en-gb/responsibility/grants-and-donations/](https://www.gsk.com/en-gb/responsibility/grants-and-donations/)
+**Evidence:** Not identified
+
+10. **Ascendis Pharma – Medical Grants | Ascendis Pharma**
+
+**Status:** Unknown
+**Sponsor:** Ascendis Pharma
+**Type:** Grant
+**Focus:** Medical and scientific initiative grants.
+**Funding:** independent medical education; apply for a grant
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Not identified
+**Priority:** NONE
+**Official source:** [https://ascendispharma.com/pipeline/medical-grants/](https://ascendispharma.com/pipeline/medical-grants/)
+**Source checked:** [https://ascendispharma.com/pipeline/medical-grants/](https://ascendispharma.com/pipeline/medical-grants/)
+**Evidence:** Not identified
+
+11. **Olympus – Olympus Grants Program**
+
+**Status:** Open
+**Sponsor:** Olympus
+**Type:** Grant
+**Focus:** Independent Medical Education
+**Funding:** independent medical education; grant applications
+**Geography:** North America; Latin America
+**Deadline:** Not identified
+**Eligible applicants:** 501(c)(3) organizations or medical societies/teaching hospitals
+**Priority:** NONE
+**Official source:** [https://www.olympus-global.com/grants](https://www.olympus-global.com/grants)
+**Source checked:** [https://www.olympusamerica.com/grants/](https://www.olympusamerica.com/grants/)
+**Evidence:** Not identified
+
+## Psychiatric Disorders opportunities
+
+1. **Lundbeck – Independent medical education**
+
+**Status:** Open
+**Sponsor:** Lundbeck
+**Type:** Grant
+**Focus:** educational grants for accredited and nonaccredited medical education
+**Funding:** independent medical education; ime
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** third-party providers of education to healthcare professionals
+**Priority:** NONE
+**Official source:** [https://www.lundbeck.com/content/dam/lundbeck-com/americas/united-states/grants-and-contributions/ime/RFP-AAD-2301.pdf](https://www.lundbeck.com/content/dam/lundbeck-com/americas/united-states/grants-and-contributions/ime/RFP-AAD-2301.pdf)
+**Source checked:** [https://www.lundbeck.com/us/our-focus/community-engagement/grants-and-contributions/independent-medical-education](https://www.lundbeck.com/us/our-focus/community-engagement/grants-and-contributions/independent-medical-education)
+**Evidence:** Not identified
+
+2. **Lundbeck – Independent medical education**
+
+**Status:** Open
+**Sponsor:** Lundbeck
+**Type:** Grant
+**Focus:** educational grants for accredited and nonaccredited medical education
+**Funding:** independent medical education; ime
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** third-party providers of education to healthcare professionals
+**Priority:** NONE
+**Official source:** [https://www.lundbeck.com/content/dam/lundbeck-com/americas/united-states/grants-and-contributions/ime/RFP-AAD-2301.pdf](https://www.lundbeck.com/content/dam/lundbeck-com/americas/united-states/grants-and-contributions/ime/RFP-AAD-2301.pdf)
+**Source checked:** [https://www.lundbeck.com/us/our-focus/community-engagement/grants-and-contributions/independent-medical-education](https://www.lundbeck.com/us/our-focus/community-engagement/grants-and-contributions/independent-medical-education)
+**Evidence:** Not identified
+
+## Rare Disease opportunities
+
+1. **Ipsen Biopharmaceutical – Grant Requests - United States**
 
 **Status:** Closed
-**Sponsor:** Ipsen
+**Sponsor:** Ipsen Biopharmaceutical
 **Type:** RFP
-**Focus:** Ipsen's grants page outlines their independent medical education grants, fellowships, and RFP processes, explicitly listing Neuroscience and Oncology as therapeutic areas of focus. However, the page also states that there are currently no active RFPs in Oncology or Neuroscience.
-**Funding:** rfp; independent medical education; Independent Medical Education Grants; Fellowships; Award Programs; Scholarships; Requests for Proposals (RFPs)
-**Geography:** Not identified
+**Focus:** Grant request information for healthcare professional education.
+**Funding:** rfp; independent medical education; request for proposal
+**Geography:** USA
 **Deadline:** Not identified
 **Eligible applicants:** Not identified
 **Priority:** MEDIUM
@@ -68,184 +337,102 @@ Research checked: November 24, 2026
 **Source checked:** [https://www.ipsen.com/us/grants/](https://www.ipsen.com/us/grants/)
 **Evidence:** Each active RFP will include specific deadlines and program guidelines, such as educational focus, target audience, format, duration, and budget.
 
-4. **Taiho Oncology, Inc. – Independent Medical Education (IME) Grants / Request for Education (RFE)**
+## Rare Diseases opportunities
+
+1. **BioMarin – » Funding & Support**
 
 **Status:** Open
-**Sponsor:** Taiho Oncology, Inc.
-**Type:** RFP
-**Focus:** Independent medical education (IME) grants supporting projects aligned with Taiho’s medical priorities, focusing on specific therapeutic areas to improve patient outcomes.
-**Funding:** rfp; independent medical education; ime; Request for Education; funding opportunity; apply for a grant
-**Geography:** United States
-**Deadline:** Applications may only be submitted through our Medical Education Grants online portal a minimum of 60 days prior to the activity date.
-**Eligible applicants:** Accreditation by ACCME, EACCME, ACPE, NLNAC, or a medical society recognized by ACCME or EACCME. Unsolicited written request.
-**Priority:** MEDIUM
-**Official source:** [https://www.taihopharma.ca/documents/47/RFE_CRC_2026.pdf](https://www.taihopharma.ca/documents/47/RFE_CRC_2026.pdf)
-**Source checked:** [https://www.taihooncology.com/us/grants-donations/continuing-medical-education/](https://www.taihooncology.com/us/grants-donations/continuing-medical-education/)
-**Evidence:** Request for Education Requests for Education (RFEs) are issued to support projects aligned with Taiho’s medical priorities, focusing on specific therapeutic areas to improve patient outcomes. Active RFEs will be listed below.
-
-5. **Genentech – Independent Medical Education Grants**
-
-**Status:** Open
-**Sponsor:** Genentech
-**Type:** RFP
-**Focus:** Independent Medical Education (IME) grants to advance excellence in medicine and healthcare and improve patient health outcomes.
-**Funding:** rfp; independent medical education; ime; apply for funding; Independent Medical Education; grants; funding; submit a proposal; Request for Proposals
-**Geography:** United States
-**Deadline:** Grant requests must be submitted at least 60 days prior to the project/program/event start date.
-**Eligible applicants:** Accredited provider organizations. Exclusions for political/sectarian organizations, individuals, group practices, and certain third-party providers. Firewall requirements apply.
-**Priority:** MEDIUM
-**Official source:** [https://cdcciam.gene.com/](https://cdcciam.gene.com/)
-**Source checked:** [https://www.gene.com/good/giving/corporate-giving/imed](https://www.gene.com/good/giving/corporate-giving/imed)
-**Evidence:** Not identified
-
-6. **Daiichi Sankyo, Inc. – Independent Grants**
-
-**Status:** Open
-**Sponsor:** Daiichi Sankyo, Inc.
-**Type:** RFP
-**Focus:** Education That Ultimately Benefits Patients; accelerating evidence into practice; improve patient care; advance basic and/or clinical science
-**Funding:** independent medical education; cga; Call for Grant Application (CGA); Requests for Proposals (RFPs); Independent Medical Education Grants; Independent Patient Education Grants; Scientific Advancement Grants
-**Geography:** United States
-**Deadline:** Independent Grant requests are accepted for review on an ongoing basis and can be submitted at any time, however requests must be received a minimum of 60 days before the first activity start date.
-**Eligible applicants:** eligible organizations
-**Priority:** MEDIUM
-**Official source:** [https://daiichisankyo.us/independent-grants](https://daiichisankyo.us/independent-grants)
-**Source checked:** [https://daiichisankyo.us/independent-grants](https://daiichisankyo.us/independent-grants)
-**Evidence:** Not identified
-
-7. **Daiichi Sankyo, Inc. – Independent Grants**
-
-**Status:** Open
-**Sponsor:** Daiichi Sankyo, Inc.
-**Type:** RFP
-**Focus:** Independent education and scientific programs that offer fair and balanced, scientifically accurate information, including Independent Medical Education Grants, Independent Patient Education Grants, and Scientific Advancement Grants.
-**Funding:** independent medical education; cga; request for proposal; rfp; call for grant applications; ime; apply for funding
-**Geography:** Not identified
-**Deadline:** minimum of 60 days before the first activity start date
-**Eligible applicants:** eligible organizations; Accredited Provider, or the institution submitting Non-CME proposals
-**Priority:** MEDIUM
-**Official source:** [https://daiichisankyo.us/independent-grants](https://daiichisankyo.us/independent-grants)
-**Source checked:** [https://daiichisankyo.us/independent-medical-education](https://daiichisankyo.us/independent-medical-education)
-**Evidence:** Daiichi Sankyo, Inc. therefore accepts grant applications that are either unsolicited or in response to a Call for Grant Application (CGA) or Requests for Proposals (RFPs).
-
-8. **Daiichi Sankyo – CGA-2026 IME_RFP_103 TROP2/nonAGA NSCLC**
-
-**Status:** Open
-**Sponsor:** Daiichi Sankyo
+**Sponsor:** BioMarin
 **Type:** Grant
-**Focus:** Independent Medical Education Grants focusing on TROP2/nonAGA NSCLC (Non-Small Cell Lung Cancer).
-**Funding:** rfp; independent medical education; ime; cga; call for grants; Request for Proposals; RFPs; Call for Grants; CGAs; Independent Medical Education; IME; grant applications; Independent Grants; funding
-**Geography:** Not identified
-**Deadline:** 10/16/2026
-**Eligible applicants:** Grants to eligible educational organizations for accredited certified Continuing Medical Education (CME), and non-CME education. IME Grants also include Healthcare Improvement (HCI) or Quality Improvement (QI) initiatives.
-**Priority:** NONE
-**Official source:** [https://grantsandgivingportal.dsi.steeprockinc.com/TROP2_IME_RFP_103.pdf](https://grantsandgivingportal.dsi.steeprockinc.com/TROP2_IME_RFP_103.pdf)
-**Source checked:** [https://grantsandgivingportal.dsi.steeprockinc.com/](https://grantsandgivingportal.dsi.steeprockinc.com/)
-**Evidence:** We currently accept requests for the following funding types: Independent Grants*: Independent Medical Education: Grants to eligible educational organizations for accredited certified Continuing Medical Education (CME), and non-CME education.
-
-9. **Daiichi Sankyo – CGA-2026 IME_RFP_103 TROP2/nonAGA NSCLC**
-
-**Status:** Open
-**Sponsor:** Daiichi Sankyo
-**Type:** Grant
-**Focus:** Independent Medical Education Grants focusing on TROP2/nonAGA NSCLC (Non-Small Cell Lung Cancer).
-**Funding:** rfp; independent medical education; ime; cga; call for grants; Request for Proposals; RFPs; Call for Grants; CGAs; Independent Medical Education; IME; grant applications; Independent Grants; funding
-**Geography:** Not identified
-**Deadline:** 10/16/2026
-**Eligible applicants:** Grants to eligible educational organizations for accredited certified Continuing Medical Education (CME), and non-CME education. IME Grants also include Healthcare Improvement (HCI) or Quality Improvement (QI) initiatives.
-**Priority:** NONE
-**Official source:** [https://grantsandgivingportal.dsi.steeprockinc.com/TROP2_IME_RFP_103.pdf](https://grantsandgivingportal.dsi.steeprockinc.com/TROP2_IME_RFP_103.pdf)
-**Source checked:** [https://grantsandgivingportal.dsi.steeprockinc.com/](https://grantsandgivingportal.dsi.steeprockinc.com/)
-**Evidence:** We currently accept requests for the following funding types: Independent Grants*: Independent Medical Education: Grants to eligible educational organizations for accredited certified Continuing Medical Education (CME), and non-CME education.
-
-## Other Funding Opportunities opportunities
-
-1. **Pfizer – Funded Initiatives | Pfizer**
-
-**Status:** Closed
-**Sponsor:** Pfizer
-**Type:** RFP
-**Focus:** Archive of past funded quality improvement initiatives
-**Funding:** rfp; RFP
+**Focus:** Rare disease and genetic disorder research
+**Funding:** independent medical education; apply for funding; independent medical education funding
 **Geography:** Not identified
 **Deadline:** Not identified
-**Eligible applicants:** Not identified
-**Priority:** MEDIUM
-**Official source:** [https://cdn.pfizer.com/pfizercom/funded_initiative_proposal/10302377_CHOP.pdf?VersionId=ol3n9UfQmq0scWe9KBKUB9TZNzBC5X2B](https://cdn.pfizer.com/pfizercom/funded_initiative_proposal/10302377_CHOP.pdf?VersionId=ol3n9UfQmq0scWe9KBKUB9TZNzBC5X2B)
-**Source checked:** [https://www.pfizer.com/about/programs-policies/grants/quality-improvement/funded-initiatives](https://www.pfizer.com/about/programs-policies/grants/quality-improvement/funded-initiatives)
-**Evidence:** Pfizer will publish full proposals of funded initiatives, in addition to any milestone updates, interim reports, final outcomes assessments and any other relevant, pertinent data and information that may be of interest to the healthcare community.
+**Eligible applicants:** Scientific researchers, hospitals, professional societies, medical education providers
+**Priority:** NONE
+**Official source:** [https://biomarin.eu/wp-content/uploads/2023/11/BioMarin-UK-Tax-Strategy.pdf](https://biomarin.eu/wp-content/uploads/2023/11/BioMarin-UK-Tax-Strategy.pdf)
+**Source checked:** [https://biomarin.eu/our-science/funding-and-support/](https://biomarin.eu/our-science/funding-and-support/)
+**Evidence:** Not identified
 
-2. **Novartis – Educational Grants | Novartis United States of America**
+## Rare Neurological Diseases opportunities
+
+1. **Harmony Biosciences – Community Grants and Medical Education Grants**
+
+**Status:** Open
+**Sponsor:** Harmony Biosciences
+**Type:** Grant
+**Focus:** Grants for non-profit patient-centric initiatives, medical education, and investigator-sponsored studies.
+**Funding:** apply for funding; external funding; funding opportunity; medical education grants
+**Geography:** Not identified
+**Deadline:** Not identified
+**Eligible applicants:** Non-profit organizations, professional healthcare/patient organizations, independent investigators.
+**Priority:** NONE
+**Official source:** [https://www.harmonybiosciences.com/wp-content/uploads/2024/09/Medical_Education_Grants_and_Sponsorship_Frequently_Asked_Questions_R1.pdf](https://www.harmonybiosciences.com/wp-content/uploads/2024/09/Medical_Education_Grants_and_Sponsorship_Frequently_Asked_Questions_R1.pdf)
+**Source checked:** [https://www.harmonybiosciences.com/community-grants](https://www.harmonybiosciences.com/community-grants)
+**Evidence:** Not identified
+
+## Rett Syndrome opportunities
+
+1. **Acadia Pharmaceuticals – Independent Medical Education Grants**
+
+**Status:** Open
+**Sponsor:** Acadia Pharmaceuticals
+**Type:** Grant
+**Focus:** Independent medical education programs that improve disease awareness and patient care.
+**Funding:** independent medical education; grant proposal
+**Geography:** Not identified
+**Deadline:** 60 days or more in advance of the event
+**Eligible applicants:** Not identified
+**Priority:** NONE
+**Official source:** [https://acadia-grants.steeprockinc.com/](https://acadia-grants.steeprockinc.com/)
+**Source checked:** [https://acadia.com/en-us/healthcare-professionals/resources/independent-medical-education-grants](https://acadia.com/en-us/healthcare-professionals/resources/independent-medical-education-grants)
+**Evidence:** Not identified
+
+2. **Acadia Pharmaceuticals – Independent Medical Education Grants**
+
+**Status:** Open
+**Sponsor:** Acadia Pharmaceuticals
+**Type:** Grant
+**Focus:** Independent medical education programs that improve disease awareness and patient care.
+**Funding:** independent medical education; grant proposal
+**Geography:** Not identified
+**Deadline:** 60 days or more in advance of the event
+**Eligible applicants:** Not identified
+**Priority:** NONE
+**Official source:** [https://acadia-grants.steeprockinc.com/](https://acadia-grants.steeprockinc.com/)
+**Source checked:** [https://acadia.com/en-us/healthcare-professionals/resources/independent-medical-education-grants](https://acadia.com/en-us/healthcare-professionals/resources/independent-medical-education-grants)
+**Evidence:** Not identified
+
+## Virology opportunities
+
+1. **Gilead Sciences – Gilead Sciences: Medical Education**
 
 **Status:** Unknown
-**Sponsor:** Novartis
+**Sponsor:** Gilead Sciences
 **Type:** Grant
-**Focus:** This page provides information about Novartis's general external funding portal for educational grants and sponsorships. However, it does not specify any current oncology or neurology-focused funding opportunities.
-**Funding:** rfp; external funding
+**Focus:** Medical education grants and funding
+**Funding:** independent medical education; apply for funding; requests for proposals; rfp
 **Geography:** Not identified
 **Deadline:** Not identified
-**Eligible applicants:** Not identified
-**Priority:** NONE
-**Official source:** [https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=2932&x_proposal_type_id=51678](https://www.cybergrants.com/pls/cybergrants/ao_login.login?x_gm_id=2932&x_proposal_type_id=51678)
-**Source checked:** [https://www.novartis.com/us-en/about/external-funding/educational-grants](https://www.novartis.com/us-en/about/external-funding/educational-grants)
+**Eligible applicants:** Academic medical centers, hospitals, professional societies, non-profits
+**Priority:** MEDIUM
+**Official source:** [https://gilead-grants.steeprockinc.com/](https://gilead-grants.steeprockinc.com/)
+**Source checked:** [https://www.gilead.com/responsibility/medical-education](https://www.gilead.com/responsibility/medical-education)
 **Evidence:** Not identified
 
-3. **Sobi – Grants | Sobi Grants Portal**
+## Women'S Health opportunities
+
+1. **Organon – Independent Medical Education (IME) Grants**
 
 **Status:** Open
-**Sponsor:** Sobi
+**Sponsor:** Organon
 **Type:** Grant
-**Focus:** Sobi's grants portal allows for submission of various educational and research grants, but does not announce specific oncology or neurology funding opportunities as a current focus.
-**Funding:** funding opportunity
-**Geography:** Not identified
+**Focus:** Independent Medical Education
+**Funding:** independent medical education; ime
+**Geography:** USA
 **Deadline:** Not identified
-**Eligible applicants:** Not identified
+**Eligible applicants:** Hospitals, academic medical centers, medical schools, professional medical associations/societies, and medical education companies.
 **Priority:** NONE
-**Official source:** [https://grants.sobi.com/](https://grants.sobi.com/)
-**Source checked:** [https://grants.sobi.com/](https://grants.sobi.com/)
-**Evidence:** Sobi only considers grants that are aligned with our current approved products, approved therapeutic areas, and/or pipeline.
-
-4. **Pfizer – Independent Medical Education | Pfizer**
-
-**Status:** Unknown
-**Sponsor:** Pfizer
-**Type:** Grant
-**Focus:** This Pfizer page describes its Independent Medical Education grant program and the process for posting Requests for Proposals (RFPs) in certain clinical areas. However, it does not list any specific oncology or neurology RFPs on this page, making it irrelevant for direct targeting.
-**Funding:** request for proposal; rfp; independent medical education
-**Geography:** Not identified
-**Deadline:** Not identified
-**Eligible applicants:** Not identified
-**Priority:** NONE
-**Official source:** [https://www.pfizer.com/about/programs-policies/grants](https://www.pfizer.com/about/programs-policies/grants)
-**Source checked:** [https://www.pfizer.com/about/programs-policies/grants/independent-medical-education](https://www.pfizer.com/about/programs-policies/grants/independent-medical-education)
+**Official source:** [https://www.organongrants.com/](https://www.organongrants.com/)
+**Source checked:** [https://www.organongrants.com/](https://www.organongrants.com/)
 **Evidence:** Not identified
-
-5. **Pfizer – Quality Improvement Grant Program**
-
-**Status:** Unknown
-**Sponsor:** Pfizer
-**Type:** Grant
-**Focus:** General program description for Quality Improvement grants
-**Funding:** request for proposal; rfp; grants; Request for Proposal; RFP; Competitive Grant Program; open RFPs
-**Geography:** Not identified
-**Deadline:** Not identified
-**Eligible applicants:** Not identified
-**Priority:** NONE
-**Official source:** [https://www.pfizer.com/about/programs-policies/grants](https://www.pfizer.com/about/programs-policies/grants)
-**Source checked:** [https://www.pfizer.com/about/programs-policies/grants/quality-improvement](https://www.pfizer.com/about/programs-policies/grants/quality-improvement)
-**Evidence:** Sign up to receive all grant announcements, including Request for Proposal (RFP) postings. Sign up for Alerts Details Competitive Grant Program Learn about our Competitive Grant Program and view open RFPs Details
-
-6. **Merck – Independent Medical Education Grants**
-
-**Status:** Closed
-**Sponsor:** Merck
-**Type:** Grant
-**Focus:** General independent medical education (IME) grant program.
-**Funding:** independent medical education; ime; Independent Medical Education Grants; IME; applications; submit applications; Requests for Proposals (RFPs); funding opportunity
-**Geography:** United States; Global
-**Deadline:** Portal closed for new applications: April 1st - 30th and July 1st - 31st. Applications should be submitted at least 60 days prior to program start for U.S. and 90 days for global applications.
-**Eligible applicants:** Healthcare Professionals (HCPs)
-**Priority:** NONE
-**Official source:** [http://www.msdgrant.com](http://www.msdgrant.com)
-**Source checked:** [http://msdimegrants.com/](http://msdimegrants.com/)
-**Evidence:** Additionally, we encourage you to regularly check our website for any updates and potential Requests for Proposals (RFPs) during this period.

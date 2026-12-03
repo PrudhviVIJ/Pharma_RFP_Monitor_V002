@@ -33,6 +33,7 @@ TARGET_TOPIC_TERMS = (
     "amyotrophic lateral sclerosis", "spinal muscular atrophy", "huntington's disease",
     "neuropathy", "cognitive impairment",
 )
+SPECIALTY_FILTER_ENABLED = os.getenv("SPECIALTY_FILTER_ENABLED", "false").lower() in {"1", "true", "yes"}
 
 FUNDING_TERMS = (
     "request for proposal", "rfp", "call for proposal", "ccp",
@@ -170,9 +171,14 @@ class GeminiEnricher:
     ) -> list[DiscoveredAnnouncement]:
         excluded = ", ".join(excluded_companies) or "none"
         terms = "; ".join(FUNDING_TERMS)
+        specialty_rules = (
+            f"Require explicit oncology or neurology relevance. Relevant topic examples: {'; '.join(TARGET_TOPIC_TERMS)}."
+            if SPECIALTY_FILTER_ENABLED
+            else "Do not restrict results by therapeutic specialty; include any pharmaceutical or biotechnology funding/proposal opportunity."
+        )
         prompt = f"""
 Find additional pharmaceutical or biotechnology companies, excluding: {excluded},
-that have public oncology or neurology announcements matching these funding terms: {terms}.
+that have public announcements matching these funding terms: {terms}.
 Run several focused searches, including exact-phrase searches and combinations
 with terms such as deadline, applications, medical affairs, grants, fellowship,
 and funding. Search company domains and authoritative external grant portals.
@@ -183,8 +189,7 @@ Return only JSON in this format:
 Rules:
 - Include a result only when at least one approved term appears in the announcement
   content and clearly refers to an actual funding/proposal opportunity.
-- Require explicit oncology or neurology relevance. Relevant topic examples:
-  {"; ".join(TARGET_TOPIC_TERMS)}.
+- {specialty_rules}
 - Require explicit RFP/proposal/call-for-proposals language; do not return a
   generic grant or donations program without a specific RFP opportunity.
 - Exclude incidental keyword mentions, generic program pages, forms, templates,
@@ -221,6 +226,62 @@ Rules:
                     description=str(row.get("description", "")).strip(),
                 )
             )
+        return results
+
+    def discover_company_sources(
+        self,
+        companies: list[str],
+        max_results: int = 100,
+    ) -> list[DiscoveredAnnouncement]:
+        """Find public grant/proposal pages for named companies.
+
+        This is used before scraping supplemental company names and login-only
+        portal records. Gemini proposes URLs; the caller must fetch and verify
+        every URL before it can become a finding or alert.
+        """
+        names = [str(name).strip() for name in dict.fromkeys(companies) if str(name).strip()]
+        if not names:
+            return []
+        prompt = f"""
+For these pharmaceutical or biotechnology companies:
+{json.dumps(names, ensure_ascii=False)}
+
+Find public, authoritative grant, RFP, proposal, independent medical education,
+or funding-opportunity listing pages for these companies. Search the official
+company domain first, then official grant portals and authoritative foundations,
+government, or academic sources.
+
+Return only JSON in this format:
+{{"announcements": [{{"company": "", "url": "", "description": ""}}]}}
+
+Rules:
+- Return only a direct public webpage or PDF URL that can be fetched without login.
+- Prefer a current grants/proposals listing or opportunity page over a homepage.
+- Do not return login pages, CAPTCHA pages, search-result URLs, generic news, or guessed URLs.
+- A company may have no result; omit it rather than inventing a URL.
+- Return no more than {max_results} records.
+"""
+        response = self.client.models.generate_content(
+            model=self.model,
+            contents=prompt,
+            config=self._config(tools=[self._types.Tool(google_search=self._types.GoogleSearch())]),
+        )
+        rows = _parse_json(response.text or "").get("announcements", [])
+        if not isinstance(rows, list):
+            raise ValueError("Company source announcements must be a list")
+        results = []
+        for row in rows[:max_results]:
+            if not isinstance(row, dict):
+                continue
+            url = str(row.get("url", "")).strip()
+            if not _is_safe_public_url(url):
+                continue
+            results.append(DiscoveredAnnouncement(
+                company=str(row.get("company", "")).strip(),
+                url=url,
+                description=str(row.get("description", "")).strip(),
+                discovered_from="gemini_public_company_source",
+            ))
         return results
 
     def find_public_alternative(self, company: str, source_url: str, access_reason: str = "") -> str:
@@ -268,6 +329,7 @@ Rules:
         records: list[dict[str, Any]],
         text_by_key: dict[str, str],
         batch_size: int = 5,
+        strict_ime: bool = False,
     ) -> list[dict[str, Any]]:
         """Review scraped records for fields missed by deterministic rules."""
         enriched: list[dict[str, Any]] = []
@@ -284,8 +346,21 @@ Rules:
                     "existing_evidence": record.get("evidence", ""),
                     "scraped_text": text_by_key.get(key, "")[:20000],
                 })
+            specialty_description = "oncology or neurology" if SPECIALTY_FILTER_ENABLED else "any therapeutic specialty"
+            specialty_rule = (
+                "Set is_target_rfp=true only when both target-topic evidence and explicit RFP, request-for-proposals, or call-for-proposals language are present."
+                if SPECIALTY_FILTER_ENABLED
+                else "Set is_target_rfp=true when explicit RFP, request-for-proposals, or call-for-proposals language describes a real funding opportunity."
+            )
+            strict_ime_rule = (
+                "This is a second-pass quality review. Accept only a genuine independent medical education (IME) grant/RFP. "
+                "Reject fellowship grants, residency/fellowship programs, investigator-initiated research, charitable donations, "
+                "general portals without an active opportunity, closed/expired programs, policy documents, dead links, and login pages. "
+                "Mark relevant=false when the source does not contain enough current evidence to establish an active IME grant/RFP."
+                if strict_ime else ""
+            )
             prompt = f"""
-Review these scraped public pharma/biotech pages only for oncology or neurology
+Review these scraped public pharma/biotech pages only for {specialty_description}
 RFP/proposal announcements containing one or more of these approved terms:
 {"; ".join(FUNDING_TERMS)}.
 Determine whether each occurrence is actually part of a funding/proposal
@@ -299,6 +374,7 @@ Return only JSON in this format:
   "relevant": false,
   "is_target_rfp": false,
   "confidence": "low|medium|high",
+  "rfp_title": "",
   "opportunity_title": "",
   "opportunity_status": "OPEN|CLOSED|UNKNOWN",
   "sponsor": "",
@@ -329,9 +405,13 @@ Rules:
 - Return evidence_quote as one short exact quote copied from the supplied scraped text.
 - Do not paraphrase evidence_quote and do not include facts from outside the supplied text.
 - Set relevant=true only when an approved term appears in announcement context
-  and the page describes an actual oncology or neurology RFP/proposal opportunity.
-- Set is_target_rfp=true only when both target-topic evidence and explicit RFP,
-  request-for-proposals, or call-for-proposals language are present.
+  and the page describes an actual funding/proposal opportunity.
+- Return rfp_title only when the supplied page identifies a specific RFP, call,
+  or proposal title. Do not use a generic page heading such as Homepage,
+  Medical Grants, Login, Portal, or Cloudflare as rfp_title. For a rolling
+  program page with no named call, leave rfp_title blank.
+- {specialty_rule}
+{strict_ime_rule}
 - Set relevant=false for incidental mentions, generic program descriptions,
   blank forms, templates, policy documents, tax documents, and login pages.
 - Do not treat a URL filename alone as evidence.
@@ -433,9 +513,14 @@ def merge_enrichment(result: dict[str, Any], update: dict[str, Any]) -> None:
     """Merge verified/non-empty Gemini fields without discarding scraped data."""
     if not update:
         return
+    rfp_title = str(update.get("rfp_title", "")).strip()
+    if rfp_title:
+        result["rfp_title"] = rfp_title
+        result["title_source"] = "gemini_review"
     title = str(update.get("opportunity_title", "")).strip()
     if title and title.casefold() != str(result.get("page_title", "")).casefold():
         result["opportunity_title"] = title
+        result.setdefault("title_source", "gemini_review")
     status = str(update.get("opportunity_status", "")).strip().upper()
     if status in {"OPEN", "CLOSED", "UNKNOWN"} and status != "UNKNOWN":
         result["opportunity_status"] = status

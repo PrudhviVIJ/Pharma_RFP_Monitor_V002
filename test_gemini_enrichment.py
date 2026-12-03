@@ -3,6 +3,7 @@ import os
 import unittest
 from unittest.mock import patch
 from tempfile import TemporaryDirectory
+from pathlib import Path
 
 from gemini_enrichment import (
     _parse_json,
@@ -20,6 +21,13 @@ from main import (
     deadline_is_too_soon,
     extract_deadline_text,
     is_target_rfp_record,
+    is_expired_opportunity,
+    is_page_not_found_result,
+    get_rfp_mail_title,
+    classify_candidate_type,
+    is_not_found_suppressed,
+    not_found_suppression_key,
+    update_not_found_suppressions,
     send_email_alert,
 )
 from report_csv import read_records, write_records
@@ -27,6 +35,69 @@ from opportunity_report import render_markdown
 
 
 class GeminiEnrichmentTests(unittest.TestCase):
+    def test_fellowship_opportunities_are_excluded_from_ime_targeting(self):
+        self.assertFalse(is_target_rfp_record({
+            "opportunity_title": "2027 Neuromuscular Fellowship RFP",
+            "evidence": "Independent medical education fellowship applications are open.",
+        }))
+
+    def test_ime_grant_is_targeted_and_expired_finding_is_rejected(self):
+        self.assertTrue(is_target_rfp_record({
+            "opportunity_title": "Independent Medical Education Grant RFP",
+            "evidence": "Independent medical education grant applications are open; submit proposal.",
+        }))
+        self.assertTrue(is_expired_opportunity({
+            "opportunity_status": "CLOSED",
+            "deadline_text": "No deadline identified",
+        }))
+        self.assertTrue(is_page_not_found_result({
+            "http_status": 200,
+            "page_title": "Page Not Found",
+        }))
+
+    def test_mail_title_does_not_use_generic_page_heading(self):
+        self.assertEqual(get_rfp_mail_title({"page_title": "Homepage", "opportunity_title": "Homepage"}), "RFP title not identified")
+        self.assertEqual(get_rfp_mail_title({"page_title": "Medical Grants", "rfp_title": "2027 IME Education RFP"}), "2027 IME Education RFP")
+
+    def test_candidate_type_distinguishes_active_rfp_and_ongoing_ime(self):
+        self.assertEqual(classify_candidate_type({
+            "rfp_title": "2027 IME RFP", "evidence": "Applications are open until 1 January 2027",
+        }), "ACTIVE_RFP")
+        self.assertEqual(classify_candidate_type({
+            "opportunity_title": "Medical Education Grants", "evidence": "Independent medical education grants are ongoing",
+        }), "ONGOING_IME_PROGRAM")
+
+    def test_not_found_cooldown_suppresses_only_matching_source(self):
+        with TemporaryDirectory() as directory:
+            suppression_file = Path(directory) / "not_found_suppressions.json"
+            source = {"company": "Example Pharma", "url": "https://example.com/missing"}
+            with patch("main.NOT_FOUND_SUPPRESSION_FILE", suppression_file):
+                suppressions = {}
+                update_not_found_suppressions(suppressions, [{
+                    "company": "Example Pharma",
+                    "source_url": "https://example.com/missing",
+                    "http_status": 404,
+                }])
+                self.assertTrue(is_not_found_suppressed(source, suppressions))
+                self.assertFalse(is_not_found_suppressed(
+                    {"company": "Example Pharma", "url": "https://example.com/other"},
+                    suppressions,
+                ))
+                self.assertIn(not_found_suppression_key("Example Pharma", source["url"]), suppressions)
+
+    def test_not_found_cooldown_does_not_suppress_timeout(self):
+        with TemporaryDirectory() as directory:
+            suppression_file = Path(directory) / "not_found_suppressions.json"
+            with patch("main.NOT_FOUND_SUPPRESSION_FILE", suppression_file):
+                suppressions = {}
+                update_not_found_suppressions(suppressions, [{
+                    "company": "Example Pharma",
+                    "source_url": "https://example.com/slow",
+                    "http_status": 0,
+                    "error": "Connection timed out",
+                }])
+                self.assertFalse(suppressions)
+
     def test_classification_requires_target_topic_and_rfp_language(self):
         oncology = classify(
             "Example Pharma", "https://example.com/oncology-rfp", "",
@@ -45,14 +116,14 @@ class GeminiEnrichmentTests(unittest.TestCase):
         self.assertFalse(generic["flag"])
         self.assertFalse(neurology_grant["flag"])
 
-    def test_target_rfp_record_requires_both_scope_conditions(self):
+    def test_target_rfp_record_accepts_any_specialty_by_default(self):
         self.assertTrue(is_target_rfp_record({
             "opportunity_title": "Neurology RFP",
-            "evidence": "Request for proposals for neurology education.",
+            "evidence": "Request for proposals for neurology independent medical education grant.",
         }))
-        self.assertFalse(is_target_rfp_record({
+        self.assertTrue(is_target_rfp_record({
             "opportunity_title": "General RFP",
-            "evidence": "Request for proposals for diabetes education.",
+            "evidence": "Request for proposals for diabetes independent medical education grant.",
         }))
 
     def test_parse_json_code_fence(self):
@@ -248,7 +319,7 @@ class GeminiEnrichmentTests(unittest.TestCase):
         today = date(2026, 11, 24)
         self.assertTrue(deadline_is_too_soon({"deadline_text": "November 24, 2026"}, today))
         self.assertTrue(deadline_is_too_soon({"deadline_text": "December 1, 2026"}, today))
-        self.assertFalse(deadline_is_too_soon({"deadline_text": "December 2, 2026"}, today))
+        self.assertFalse(deadline_is_too_soon({"deadline_text": "December 15, 2026"}, today))
 
     def test_report_write_is_atomic_and_readable(self):
         with TemporaryDirectory() as directory:
