@@ -153,8 +153,8 @@ jobs:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_USE_TLS: ${{ secrets.SMTP_USE_TLS }}
           ALERT_FROM: ${{ secrets.ALERT_FROM }}
-          ALERT_TO: prudhvivijayarao@gmail.com
-          REVIEW_ALERT_TO: pvijayarao1234@gmail.com
+          ALERT_TO: prudhvivijayarao@gmail.com, grants@emeded.org
+          REVIEW_ALERT_TO: pvijayarao1234@gmail.com, grants@emeded.org
 
           ALERT_MIN_LEAD_DAYS: "20"
           REQUIRE_VERIFIABLE_ALERT_DEADLINE: "true"
