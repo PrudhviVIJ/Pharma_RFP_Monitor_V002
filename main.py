@@ -141,7 +141,6 @@ CLOSED_TERMS = [
     "applications are no longer being accepted",
 ]
 RFP_TERMS = ["request for proposal", "requests for proposals", "rfp", "call for proposals", "calls for proposals"]
-FELLOWSHIP_TERMS = ("fellowship", "fellowships")
 IME_TERMS = (
     "independent medical education", "medical education grant", "medical education grants",
     "medical education funding", "ime grant", "ime grants", "\bime\b",
@@ -887,13 +886,11 @@ def is_target_rfp_record(record, update=None):
     )) + " " + " ".join(str(update.get(field, "")) for field in (
         "opportunity_title", "evidence", "evidence_quote", "focus", "therapeutic_areas", "funding_terms",
     ))
-    fellowship_only = bool(find_terms(opportunity_text, FELLOWSHIP_TERMS))
     ime_match = any(re.search(term, opportunity_text, re.I) for term in IME_TERMS)
     announcement_match = bool(find_terms(text, RFP_TERMS) or ime_match)
     return bool(
         topic_match
         and announcement_match
-        and not fellowship_only
         and (not IME_FOCUS_ENABLED or ime_match)
     )
 
